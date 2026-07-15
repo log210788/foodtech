@@ -1,0 +1,1970 @@
+{
+  "total_pages": 226,
+  "outline": [
+    {
+      "level": 1,
+      "title": "Contents",
+      "page": 6
+    },
+    {
+      "level": 1,
+      "title": "About the course",
+      "page": 8
+    },
+    {
+      "level": 1,
+      "title": "My friends",
+      "page": 12
+    },
+    {
+      "level": 1,
+      "title": "At school",
+      "page": 18
+    },
+    {
+      "level": 1,
+      "title": "Our classroom",
+      "page": 26
+    },
+    {
+      "level": 1,
+      "title": "My things",
+      "page": 32
+    },
+    {
+      "level": 1,
+      "title": "Our favourite animals",
+      "page": 40
+    },
+    {
+      "level": 1,
+      "title": "This is my family",
+      "page": 48
+    },
+    {
+      "level": 1,
+      "title": "This is my room",
+      "page": 56
+    },
+    {
+      "level": 1,
+      "title": "Review: This is me",
+      "page": 64
+    },
+    {
+      "level": 1,
+      "title": "At the fair",
+      "page": 66
+    },
+    {
+      "level": 1,
+      "title": "Our pets",
+      "page": 74
+    },
+    {
+      "level": 1,
+      "title": "My body",
+      "page": 82
+    },
+    {
+      "level": 1,
+      "title": "Our town",
+      "page": 90
+    },
+    {
+      "level": 1,
+      "title": "My home",
+      "page": 98
+    },
+    {
+      "level": 1,
+      "title": "Review: Where I live",
+      "page": 106
+    },
+    {
+      "level": 1,
+      "title": "On the farm",
+      "page": 108
+    },
+    {
+      "level": 1,
+      "title": "Sports",
+      "page": 116
+    },
+    {
+      "level": 1,
+      "title": "At the food market",
+      "page": 126
+    },
+    {
+      "level": 1,
+      "title": "At the toyshop",
+      "page": 134
+    },
+    {
+      "level": 1,
+      "title": "Our hobbies",
+      "page": 142
+    },
+    {
+      "level": 1,
+      "title": "Review: What I like",
+      "page": 150
+    },
+    {
+      "level": 1,
+      "title": "Our party clothes",
+      "page": 152
+    },
+    {
+      "level": 1,
+      "title": "Our day on the beach",
+      "page": 160
+    },
+    {
+      "level": 1,
+      "title": "Lunch time",
+      "page": 168
+    },
+    {
+      "level": 1,
+      "title": "At the park",
+      "page": 176
+    },
+    {
+      "level": 1,
+      "title": "My day",
+      "page": 184
+    },
+    {
+      "level": 1,
+      "title": "Review: Me and my day",
+      "page": 194
+    },
+    {
+      "level": 1,
+      "title": "Handwriting guide",
+      "page": 196
+    },
+    {
+      "level": 1,
+      "title": "Answers",
+      "page": 201
+    },
+    {
+      "level": 1,
+      "title": "Acknowledgments",
+      "page": 226
+    }
+  ],
+  "pages": [
+    {
+      "page_num_index": 0,
+      "page_num_pdf": 1,
+      "text_length": 0,
+      "snippet": "",
+      "heading": "",
+      "num_lines": 0
+    },
+    {
+      "page_num_index": 1,
+      "page_num_pdf": 2,
+      "text_length": 109,
+      "snippet": "FO R E V E RYO N E | JUNIOR | www.dkefe.com/junior/uk | FREE AUDIO | website and app | BEGINNER’S COURSE",
+      "heading": "FO R E V E RYO N E",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 2,
+      "page_num_pdf": 3,
+      "text_length": 1077,
+      "snippet": "Author | Ben Ffrancon Davies is a freelance writer and translator. He writes | textbooks and study guides on a wide range of subjects including ELT, | history, and literature. He also works on general non-fiction books for | children and adults. Ben studied Medieval and Modern Languages at the | University of Oxford, and has taught English in France and Spain.",
+      "heading": "Author",
+      "num_lines": 19
+    },
+    {
+      "page_num_index": 3,
+      "page_num_pdf": 4,
+      "text_length": 109,
+      "snippet": "www.dkefe.com/junior/uk | FREE AUDIO | website and app | FO R E V E RYO N E | JUNIOR | BEGINNER’S COURSE",
+      "heading": "www.dkefe.com/junior/uk",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 4,
+      "page_num_pdf": 5,
+      "text_length": 576,
+      "snippet": "Due to the complex integration of images | and text, this DK eBook has been formatted | to retain the design of the print edition. | As a result, all elements are fixed in place, | but can easily be enlarged by using | the pinch-to-zoom function.",
+      "heading": "Due to the complex integration of images",
+      "num_lines": 14
+    },
+    {
+      "page_num_index": 5,
+      "page_num_pdf": 6,
+      "text_length": 1852,
+      "snippet": "Contents | My friends | 10 | About the course | 6 | Senior Editor  Ben Ffrancon Davies",
+      "heading": "Contents",
+      "num_lines": 66
+    },
+    {
+      "page_num_index": 6,
+      "page_num_pdf": 7,
+      "text_length": 356,
+      "snippet": "My body | 80 | Our party clothes | 150 | Our town | 88",
+      "heading": "My body",
+      "num_lines": 38
+    },
+    {
+      "page_num_index": 7,
+      "page_num_pdf": 8,
+      "text_length": 2072,
+      "snippet": "6 | About the course | 1 New vocabulary | The illustrated scene helps the child practise | the vocabulary, as they listen to each word | and write it in the correct space.",
+      "heading": "About the course",
+      "num_lines": 88
+    },
+    {
+      "page_num_index": 8,
+      "page_num_pdf": 9,
+      "text_length": 2922,
+      "snippet": "7 | Answers | At the back of the book, answers to all the exercises are | clearly presented. Key information is sometimes shown | in bold to make it easier to mark the child’s work. | Review units",
+      "heading": "Answers",
+      "num_lines": 178
+    },
+    {
+      "page_num_index": 9,
+      "page_num_pdf": 10,
+      "text_length": 984,
+      "snippet": "8 | After completing the | scene by writing in all | the words, press Play | all to listen to all the | words again.",
+      "heading": "After completing the",
+      "num_lines": 54
+    },
+    {
+      "page_num_index": 10,
+      "page_num_pdf": 11,
+      "text_length": 1115,
+      "snippet": "9 | Most exercises have an | audio recording so the child | can listen to the questions | and correct answers after | completing each exercise.",
+      "heading": "Most exercises have an",
+      "num_lines": 40
+    },
+    {
+      "page_num_index": 11,
+      "page_num_pdf": 12,
+      "text_length": 85,
+      "snippet": "10 | My friends | Listen to the children and write | their names in the spaces. | Maria | B",
+      "heading": "My friends",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 12,
+      "page_num_pdf": 13,
+      "text_length": 9,
+      "snippet": "11 | A | S | S",
+      "heading": "",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 13,
+      "page_num_pdf": 14,
+      "text_length": 87,
+      "snippet": "12 | Listen and write the correct words in the spaces. | Find Max and Sara in the picture.",
+      "heading": "Listen and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 14,
+      "page_num_pdf": 15,
+      "text_length": 105,
+      "snippet": "13 | Listen and circle the | correct names. | Match the numbers | to the correct words. | Now listen and repeat.",
+      "heading": "Listen and circle the",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 15,
+      "page_num_pdf": 16,
+      "text_length": 125,
+      "snippet": "14 | Listen and colour in the numbers you hear. | Count and write the correct numbers under the pictures. | Now listen and repeat.",
+      "heading": "Listen and colour in the numbers you hear.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 16,
+      "page_num_pdf": 17,
+      "text_length": 109,
+      "snippet": "15 | Match the questions to the correct answers. | I’m eight years old. | How old are you? | Now listen and repeat.",
+      "heading": "Match the questions to the correct answers.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 17,
+      "page_num_pdf": 18,
+      "text_length": 86,
+      "snippet": "16 | At school | Listen and write the correct words in the spaces. | 2 | playground | n",
+      "heading": "At school",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 18,
+      "page_num_pdf": 19,
+      "text_length": 11,
+      "snippet": "17 | a | t | c | b",
+      "heading": "",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 19,
+      "page_num_pdf": 20,
+      "text_length": 75,
+      "snippet": "18 | Look at the pictures and tick the correct words. | Now listen and repeat.",
+      "heading": "Look at the pictures and tick the correct words.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 20,
+      "page_num_pdf": 21,
+      "text_length": 123,
+      "snippet": "19 | Look at the pictures and write the words in the correct place | on the crossword. | Listen and tick the correct pictures.",
+      "heading": "Look at the pictures and write the words in the correct place",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 21,
+      "page_num_pdf": 22,
+      "text_length": 156,
+      "snippet": "20 | Match the pictures | to the correct words. | Now listen and repeat. | Look at the pictures and | write the correct words",
+      "heading": "Match the pictures",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 22,
+      "page_num_pdf": 23,
+      "text_length": 91,
+      "snippet": "21 | Look at the pictures and write the letters in the correct order. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the letters in the correct order.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 23,
+      "page_num_pdf": 24,
+      "text_length": 77,
+      "snippet": "22 | Look at the pictures and circle the correct words. | Now listen and repeat.",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 24,
+      "page_num_pdf": 25,
+      "text_length": 170,
+      "snippet": "23 | Listen and match the questions to the correct answers. | There are four sentences. Mark the beginning and end of each | one and write them below. | Now listen and repeat.",
+      "heading": "Listen and match the questions to the correct answers.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 25,
+      "page_num_pdf": 26,
+      "text_length": 98,
+      "snippet": "24 | Our classroom | Listen and write the correct words in the spaces. | Good morning, class. | write | r",
+      "heading": "Our classroom",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 26,
+      "page_num_pdf": 27,
+      "text_length": 32,
+      "snippet": "25 | Let’s learn English! | p | s | d | p",
+      "heading": "Let’s learn English!",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 27,
+      "page_num_pdf": 28,
+      "text_length": 190,
+      "snippet": "26 | Look at the pictures and circle the correct words. | draw  /  count | play  /  spell | draw  /  write | read  /  play",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 28,
+      "page_num_pdf": 29,
+      "text_length": 138,
+      "snippet": "27 | Match the pictures to | the correct sentences. | Listen to the song and | write the correct words | in the spaces.",
+      "heading": "Match the pictures to",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 29,
+      "page_num_pdf": 30,
+      "text_length": 132,
+      "snippet": "28 | Match the numbers to the correct words. | Now listen and repeat. | Write the correct words under the numbers. | Now listen and repeat.",
+      "heading": "Match the numbers to the correct words.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 30,
+      "page_num_pdf": 31,
+      "text_length": 169,
+      "snippet": "29 | Read the words and | tick the correct pictures. | A | A | A",
+      "heading": "Read the words and",
+      "num_lines": 17
+    },
+    {
+      "page_num_index": 31,
+      "page_num_pdf": 32,
+      "text_length": 354,
+      "snippet": "30 | My things | Listen and write the correct | words in the spaces. | pink | r",
+      "heading": "My things",
+      "num_lines": 20
+    },
+    {
+      "page_num_index": 32,
+      "page_num_pdf": 33,
+      "text_length": 33,
+      "snippet": "31 | p | r | b | r | a",
+      "heading": "",
+      "num_lines": 16
+    },
+    {
+      "page_num_index": 33,
+      "page_num_pdf": 34,
+      "text_length": 143,
+      "snippet": "Match the pictures | to the correct words. | Write the correct words | next to the pictures. | Now listen and repeat. | Now listen and repeat.",
+      "heading": "Match the pictures",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 34,
+      "page_num_pdf": 35,
+      "text_length": 79,
+      "snippet": "33 | Look at the pictures and tick the correct words. | Now listen and repeat. | bag",
+      "heading": "Look at the pictures and tick the correct words.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 35,
+      "page_num_pdf": 36,
+      "text_length": 130,
+      "snippet": "34 | Listen and tick the correct pictures. | Look at the pictures and write the correct answers in the spaces. | Now listen and repeat.",
+      "heading": "Listen and tick the correct pictures.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 36,
+      "page_num_pdf": 37,
+      "text_length": 90,
+      "snippet": "35 | Now listen and repeat. | Look at the pictures and write the correct words in the spaces.",
+      "heading": "Now listen and repeat.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 37,
+      "page_num_pdf": 38,
+      "text_length": 110,
+      "snippet": "36 | Listen to the song and | colour in the picture. | Listen and tick the | correct pictures. | A",
+      "heading": "Listen to the song and",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 38,
+      "page_num_pdf": 39,
+      "text_length": 196,
+      "snippet": "37 | Look at the picture and match the questions | to the correct answers. | Now listen and repeat. | What colour is the bag? | What colour is the apple?",
+      "heading": "Look at the picture and match the questions",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 39,
+      "page_num_pdf": 40,
+      "text_length": 101,
+      "snippet": "38 | Our favourite animals | Listen and write the correct words in the spaces. | zebra | l | e",
+      "heading": "Our favourite animals",
+      "num_lines": 14
+    },
+    {
+      "page_num_index": 40,
+      "page_num_pdf": 41,
+      "text_length": 15,
+      "snippet": "39 | p | b | w | p | c",
+      "heading": "",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 41,
+      "page_num_pdf": 42,
+      "text_length": 121,
+      "snippet": "40 | Look at the pictures and circle the correct words. | Now listen and repeat. | Find and circle the five words in the grid.",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 42,
+      "page_num_pdf": 43,
+      "text_length": 159,
+      "snippet": "41 | Listen to the song and | write the correct words | in the spaces. | Look at the pictures and | write the letters in the",
+      "heading": "Listen to the song and",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 43,
+      "page_num_pdf": 44,
+      "text_length": 90,
+      "snippet": "42 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 44,
+      "page_num_pdf": 45,
+      "text_length": 147,
+      "snippet": "43 | Look at the pictures and write the correct answers in the spaces. | Now listen and repeat. | Listen and match the questions to the correct answers.",
+      "heading": "Look at the pictures and write the correct answers in the spaces.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 45,
+      "page_num_pdf": 46,
+      "text_length": 153,
+      "snippet": "44 | There are four sentences. Mark the beginning | and end of each one and write them below. | Listen and tick the correct pictures. | Now listen and repeat.",
+      "heading": "There are four sentences. Mark the beginning",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 46,
+      "page_num_pdf": 47,
+      "text_length": 445,
+      "snippet": "45 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat. | My favourite animal | is a | My favourite animal",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 27
+    },
+    {
+      "page_num_index": 47,
+      "page_num_pdf": 48,
+      "text_length": 115,
+      "snippet": "46 | This is my family | Listen and write the correct | words in the spaces. | my family | my g",
+      "heading": "This is my family",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 48,
+      "page_num_pdf": 49,
+      "text_length": 241,
+      "snippet": "47 | my u | my a | my c | my family             my mother / mum             me | my grandmother / grandma             my brother             my aunt",
+      "heading": "my u",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 49,
+      "page_num_pdf": 50,
+      "text_length": 141,
+      "snippet": "48 | Match the pictures | to the correct words. | Look at the pictures and | tick the correct words. | Now listen and repeat.",
+      "heading": "Match the pictures",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 50,
+      "page_num_pdf": 51,
+      "text_length": 91,
+      "snippet": "49 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 51,
+      "page_num_pdf": 52,
+      "text_length": 40,
+      "snippet": "50 | Listen and tick the correct answers.",
+      "heading": "Listen and tick the correct answers.",
+      "num_lines": 2
+    },
+    {
+      "page_num_index": 52,
+      "page_num_pdf": 53,
+      "text_length": 111,
+      "snippet": "51 | Find and circle the four words in the grid. | Match the pictures to the correct words. | Now listen and repeat.",
+      "heading": "Find and circle the four words in the grid.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 53,
+      "page_num_pdf": 54,
+      "text_length": 90,
+      "snippet": "52 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 54,
+      "page_num_pdf": 55,
+      "text_length": 141,
+      "snippet": "53 | Listen to the song and write the correct words in the spaces. | Look at the pictures and tick the correct sentences. | Now listen and repeat.",
+      "heading": "Listen to the song and write the correct words in the spaces.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 55,
+      "page_num_pdf": 56,
+      "text_length": 105,
+      "snippet": "54 | This is my room | Listen and write the correct | words in the spaces. | 3 | 4",
+      "heading": "This is my room",
+      "num_lines": 19
+    },
+    {
+      "page_num_index": 56,
+      "page_num_pdf": 57,
+      "text_length": 18,
+      "snippet": "55 | 13 | b | b | t | b",
+      "heading": "",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 57,
+      "page_num_pdf": 58,
+      "text_length": 108,
+      "snippet": "56 | Match the pictures | to the correct words. | Now listen and repeat. | Listen and tick the | correct pictures.",
+      "heading": "Match the pictures",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 58,
+      "page_num_pdf": 59,
+      "text_length": 152,
+      "snippet": "57 | Read the sentences and tick the correct pictures. | A | A | A | A",
+      "heading": "Read the sentences and tick the correct pictures.",
+      "num_lines": 16
+    },
+    {
+      "page_num_index": 59,
+      "page_num_pdf": 60,
+      "text_length": 90,
+      "snippet": "58 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 60,
+      "page_num_pdf": 61,
+      "text_length": 262,
+      "snippet": "59 | Now listen and repeat. | Look at the pictures and write the correct names in the spaces. | I’ve got a rug. | I’ve got a computer. | I haven’t got a doll.",
+      "heading": "Now listen and repeat.",
+      "num_lines": 11
+    },
+    {
+      "page_num_index": 61,
+      "page_num_pdf": 62,
+      "text_length": 279,
+      "snippet": "60 | Listen and write the correct answers below. | Have you got a car? | Have you got a chair? | Have you got a lamp? | Have you got a desk?",
+      "heading": "Listen and write the correct answers below.",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 62,
+      "page_num_pdf": 63,
+      "text_length": 539,
+      "snippet": "61 | Listen to the song and write the correct | words in the spaces. | Look at the pictures and tick the correct answers. | Now listen and repeat. | Have you got a car?",
+      "heading": "Listen to the song and write the correct",
+      "num_lines": 32
+    },
+    {
+      "page_num_index": 63,
+      "page_num_pdf": 64,
+      "text_length": 179,
+      "snippet": "62 | Review: This is me | My name’s Max. | I’m ten years old. | My favourite animal is a hippo. | I’ve got a tablet.",
+      "heading": "Review: This is me",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 64,
+      "page_num_pdf": 65,
+      "text_length": 191,
+      "snippet": "63 | Write about yourself then draw your room | and your favourite toy. | My name’s | . | I’m",
+      "heading": "Write about yourself then draw your room",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 65,
+      "page_num_pdf": 66,
+      "text_length": 76,
+      "snippet": "64 | At the fair | Listen and write the correct | words in the spaces. | tired | h",
+      "heading": "At the fair",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 66,
+      "page_num_pdf": 67,
+      "text_length": 15,
+      "snippet": "65 | s | h | e | h | c",
+      "heading": "",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 67,
+      "page_num_pdf": 68,
+      "text_length": 215,
+      "snippet": "66 | Look at the pictures and circle the correct words. | excited  /  tired | cold  /  hungry | sad  /  tired | thirsty  /  hungry",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 68,
+      "page_num_pdf": 69,
+      "text_length": 164,
+      "snippet": "67 | Listen to the song and | write the correct words | in the spaces. | Look at the pictures and | write the correct words",
+      "heading": "Listen to the song and",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 69,
+      "page_num_pdf": 70,
+      "text_length": 110,
+      "snippet": "68 | Match the pictures to the correct sentences. | Listen and tick the correct sentences. | Now listen and repeat.",
+      "heading": "Match the pictures to the correct sentences.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 70,
+      "page_num_pdf": 71,
+      "text_length": 90,
+      "snippet": "69 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 71,
+      "page_num_pdf": 72,
+      "text_length": 132,
+      "snippet": "70 | Listen and match the questions to the correct answers. | Look at the pictures and tick the correct answers. | Now listen and repeat.",
+      "heading": "Listen and match the questions to the correct answers.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 72,
+      "page_num_pdf": 73,
+      "text_length": 92,
+      "snippet": "71 | Look at the pictures and write the correct answers in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct answers in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 73,
+      "page_num_pdf": 74,
+      "text_length": 103,
+      "snippet": "72 | Our pets | Look! Andy’s | got a dog. | Listen and write the correct words in the spaces. | rabbit",
+      "heading": "Our pets",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 74,
+      "page_num_pdf": 75,
+      "text_length": 11,
+      "snippet": "73 | f | v | c | s",
+      "heading": "",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 75,
+      "page_num_pdf": 76,
+      "text_length": 166,
+      "snippet": "74 | Look at the | pictures and tick | the correct words. | Now listen and repeat. | Now listen and repeat.",
+      "heading": "Look at the",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 76,
+      "page_num_pdf": 77,
+      "text_length": 114,
+      "snippet": "75 | Listen and tick the correct pictures. | Look at the pictures and write the correct words. | Now listen and repeat.",
+      "heading": "Listen and tick the correct pictures.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 77,
+      "page_num_pdf": 78,
+      "text_length": 401,
+      "snippet": "76 | Listen to the song and | write the correct words | in the spaces. | Match the pictures | to the correct words.",
+      "heading": "Listen to the song and",
+      "num_lines": 30
+    },
+    {
+      "page_num_index": 78,
+      "page_num_pdf": 79,
+      "text_length": 41,
+      "snippet": "77 | Listen and tick the correct pictures.",
+      "heading": "Listen and tick the correct pictures.",
+      "num_lines": 2
+    },
+    {
+      "page_num_index": 79,
+      "page_num_pdf": 80,
+      "text_length": 275,
+      "snippet": "78 | Look at the pictures and tick the correct answers. | Now listen and repeat. | Has she got a dog? | Yes, she has. | Yes, he has.",
+      "heading": "Look at the pictures and tick the correct answers.",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 80,
+      "page_num_pdf": 81,
+      "text_length": 211,
+      "snippet": "79 | Read the questions and tick the correct pictures. | A | A | A | A",
+      "heading": "Read the questions and tick the correct pictures.",
+      "num_lines": 18
+    },
+    {
+      "page_num_index": 81,
+      "page_num_pdf": 82,
+      "text_length": 95,
+      "snippet": "80 | My body | My | Listen and write the correct words in the spaces. | hair | n",
+      "heading": "My body",
+      "num_lines": 17
+    },
+    {
+      "page_num_index": 82,
+      "page_num_pdf": 83,
+      "text_length": 44,
+      "snippet": "81 | 15 | The robot’s | got red eyes. | e | t",
+      "heading": "The robot’s",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 83,
+      "page_num_pdf": 84,
+      "text_length": 112,
+      "snippet": "82 | Find and circle the five words in the grid. | Match the pictures to the correct words. | Now listen and repeat.",
+      "heading": "Find and circle the five words in the grid.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 84,
+      "page_num_pdf": 85,
+      "text_length": 130,
+      "snippet": "83 | Write the correct words | next to the pictures. | Now listen and repeat. | Listen and tick the | correct pictures.",
+      "heading": "Write the correct words",
+      "num_lines": 14
+    },
+    {
+      "page_num_index": 85,
+      "page_num_pdf": 86,
+      "text_length": 261,
+      "snippet": "84 | Look at the picture and write the correct | words in the spaces. | Now listen and repeat. | The robot’s got green | .",
+      "heading": "Look at the picture and write the correct",
+      "num_lines": 18
+    },
+    {
+      "page_num_index": 86,
+      "page_num_pdf": 87,
+      "text_length": 423,
+      "snippet": "85 | Listen and colour in the robot. | Listen and circle the correct answers. | Has the robot got four arms? | 2 Has it got green eyes? | 3 Has the robot got orange teeth?",
+      "heading": "Listen and colour in the robot.",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 87,
+      "page_num_pdf": 88,
+      "text_length": 398,
+      "snippet": "86 | Look at the picture and write the correct answers in the spaces. | 2 Has it got two legs? | Has it got three arms? | 3 Has it got orange hands? | 1 Has it got purple eyes?",
+      "heading": "Look at the picture and write the correct answers in the spaces.",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 88,
+      "page_num_pdf": 89,
+      "text_length": 131,
+      "snippet": "87 | Listen to the song and write the correct words | in the spaces. | Match the pictures to the correct words. | Now listen and repeat.",
+      "heading": "Listen to the song and write the correct words",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 89,
+      "page_num_pdf": 90,
+      "text_length": 300,
+      "snippet": "88 | Our town | Listen and write the correct | words in the spaces. | airport | a",
+      "heading": "Our town",
+      "num_lines": 22
+    },
+    {
+      "page_num_index": 90,
+      "page_num_pdf": 91,
+      "text_length": 29,
+      "snippet": "89 | h | h | f | s | b",
+      "heading": "",
+      "num_lines": 14
+    },
+    {
+      "page_num_index": 91,
+      "page_num_pdf": 92,
+      "text_length": 214,
+      "snippet": "90 | Look at the pictures and circle the correct words. | zoo  /  street | bike  /  helicopter | hospital  /  shop | bus  /  lorry",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 92,
+      "page_num_pdf": 93,
+      "text_length": 160,
+      "snippet": "91 | Listen to the song and | write the correct words | in the spaces. | Look at the pictures and | write the letters in the",
+      "heading": "Listen to the song and",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 93,
+      "page_num_pdf": 94,
+      "text_length": 101,
+      "snippet": "92 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat. | two shops.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 94,
+      "page_num_pdf": 95,
+      "text_length": 217,
+      "snippet": "93 | Read the sentences and tick the correct pictures. | A | A | A | A",
+      "heading": "Read the sentences and tick the correct pictures.",
+      "num_lines": 19
+    },
+    {
+      "page_num_index": 95,
+      "page_num_pdf": 96,
+      "text_length": 152,
+      "snippet": "94 | Look at the picture and write the correct words in the spaces. | Now listen and repeat. | hospital and the bookshop. | Where’s the bookshop? | the bookshop.",
+      "heading": "Look at the picture and write the correct words in the spaces.",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 96,
+      "page_num_pdf": 97,
+      "text_length": 196,
+      "snippet": "95 | Listen and match the questions to the correct answers. | I live next to the zoo. | It’s between the fire | station and the shop. | It’s between the airport",
+      "heading": "Listen and match the questions to the correct answers.",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 97,
+      "page_num_pdf": 98,
+      "text_length": 331,
+      "snippet": "96 | My home | Listen and write the correct | words in the spaces. | garden | b",
+      "heading": "My home",
+      "num_lines": 22
+    },
+    {
+      "page_num_index": 98,
+      "page_num_pdf": 99,
+      "text_length": 39,
+      "snippet": "97 | w | w | f | a | b",
+      "heading": "",
+      "num_lines": 19
+    },
+    {
+      "page_num_index": 99,
+      "page_num_pdf": 100,
+      "text_length": 141,
+      "snippet": "98 | Look at the pictures and circle the correct words. | Now listen and repeat. | Match the pictures to the correct words. | Now listen and repeat.",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 100,
+      "page_num_pdf": 101,
+      "text_length": 179,
+      "snippet": "99 | Look at the pictures and | tick the correct words. | Now listen and repeat. | Look at the pictures and | write the correct words",
+      "heading": "Look at the pictures and",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 101,
+      "page_num_pdf": 102,
+      "text_length": 145,
+      "snippet": "100 | Write the correct words under the pictures. | Now listen and repeat. | Look at the pictures and circle the correct words. | Now listen and repeat.",
+      "heading": "Write the correct words under the pictures.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 102,
+      "page_num_pdf": 103,
+      "text_length": 109,
+      "snippet": "101 | Listen to the song and | write the correct words | in the spaces. | Listen and tick the | correct pictures.",
+      "heading": "Listen to the song and",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 103,
+      "page_num_pdf": 104,
+      "text_length": 127,
+      "snippet": "102 | Look at the pictures and write the correct answers in the spaces. | Now listen and repeat. | Is there a sofa | in the kitchen?",
+      "heading": "Look at the pictures and write the correct answers in the spaces.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 104,
+      "page_num_pdf": 105,
+      "text_length": 92,
+      "snippet": "103 | Look at the picture and write the correct answers in the spaces. | Now listen and repeat.",
+      "heading": "Look at the picture and write the correct answers in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 105,
+      "page_num_pdf": 106,
+      "text_length": 208,
+      "snippet": "104 | Review: Where I live | 104 | Listen and read. | I’m Andy and this is my town. | In my town, there’s a hospital and a school.",
+      "heading": "Review: Where I live",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 106,
+      "page_num_pdf": 107,
+      "text_length": 189,
+      "snippet": "105 | 105 | Write about your town then | draw your house and town. | I’m | and this is my town.",
+      "heading": "Write about your town then",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 107,
+      "page_num_pdf": 108,
+      "text_length": 85,
+      "snippet": "106 | On the farm | Listen and write the correct | words in the spaces. | pig | t",
+      "heading": "On the farm",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 108,
+      "page_num_pdf": 109,
+      "text_length": 20,
+      "snippet": "107 | t | h | b | d | g",
+      "heading": "",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 109,
+      "page_num_pdf": 110,
+      "text_length": 86,
+      "snippet": "108 | Find and circle the five words in the grid. | Listen and tick the correct pictures.",
+      "heading": "Find and circle the five words in the grid.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 110,
+      "page_num_pdf": 111,
+      "text_length": 167,
+      "snippet": "109 | Look at the pictures and | circle the correct words. | Now listen and repeat. | Look at the pictures and | write the correct words",
+      "heading": "Look at the pictures and",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 111,
+      "page_num_pdf": 112,
+      "text_length": 97,
+      "snippet": "110 | Look at the picture and match the questions | to the correct answers. | Now listen and repeat.",
+      "heading": "Look at the picture and match the questions",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 112,
+      "page_num_pdf": 113,
+      "text_length": 78,
+      "snippet": "111 | Look at the pictures and circle the correct words. | Now listen and repeat.",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 113,
+      "page_num_pdf": 114,
+      "text_length": 91,
+      "snippet": "112 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 114,
+      "page_num_pdf": 115,
+      "text_length": 208,
+      "snippet": "113 | Look at the pictures and | tick the correct sentences. | Now listen and repeat. | Listen to the song and | write the correct words",
+      "heading": "Look at the pictures and",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 115,
+      "page_num_pdf": 116,
+      "text_length": 200,
+      "snippet": "114 | Sports | Listen and write the correct | words in the spaces. | basketball | b",
+      "heading": "Sports",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 116,
+      "page_num_pdf": 117,
+      "text_length": 12,
+      "snippet": "115 | s | b | t | i",
+      "heading": "",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 117,
+      "page_num_pdf": 118,
+      "text_length": 109,
+      "snippet": "116 | Listen and tick the correct pictures. | Write the correct words under the pictures. | Now listen and repeat.",
+      "heading": "Listen and tick the correct pictures.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 118,
+      "page_num_pdf": 119,
+      "text_length": 91,
+      "snippet": "117 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 119,
+      "page_num_pdf": 120,
+      "text_length": 171,
+      "snippet": "118 | Look at the pictures and circle the correct words. | Now listen and repeat. | Read the words and tick the correct pictures. | A | A",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 17
+    },
+    {
+      "page_num_index": 120,
+      "page_num_pdf": 121,
+      "text_length": 174,
+      "snippet": "119 | Match the pictures to | the correct words. | Now listen and repeat. | Look at the pictures and | write the correct words",
+      "heading": "Match the pictures to",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 121,
+      "page_num_pdf": 122,
+      "text_length": 69,
+      "snippet": "120 | Listen and write the correct words in the spaces. | play football.",
+      "heading": "Listen and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 122,
+      "page_num_pdf": 123,
+      "text_length": 64,
+      "snippet": "121 | Listen and tick the correct answers. | Can you play football?",
+      "heading": "Listen and tick the correct answers.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 123,
+      "page_num_pdf": 124,
+      "text_length": 114,
+      "snippet": "122 | Now listen and repeat. | Look at the pictures and write the correct words in the spaces. | Can she play football?",
+      "heading": "Now listen and repeat.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 124,
+      "page_num_pdf": 125,
+      "text_length": 171,
+      "snippet": "123 | Listen and match the questions to the correct answers. | There are four sentences. Mark the beginning | and end of each one and write them below. | Now listen and repeat.",
+      "heading": "Listen and match the questions to the correct answers.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 125,
+      "page_num_pdf": 126,
+      "text_length": 141,
+      "snippet": "124 | At the food market | Listen and write the correct | words in the spaces. | 2 | Can I have some",
+      "heading": "At the food market",
+      "num_lines": 21
+    },
+    {
+      "page_num_index": 126,
+      "page_num_pdf": 127,
+      "text_length": 16,
+      "snippet": "125 | o | f | p | m | c",
+      "heading": "",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 127,
+      "page_num_pdf": 128,
+      "text_length": 92,
+      "snippet": "126 | Look at the pictures and write the letters in the correct order. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the letters in the correct order.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 128,
+      "page_num_pdf": 129,
+      "text_length": 186,
+      "snippet": "127 | Listen to the song and write the correct words in the spaces. | Colour in the three foods that you heard in the song. | Match the pictures to the correct words. | Now listen and repeat.",
+      "heading": "Listen to the song and write the correct words in the spaces.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 129,
+      "page_num_pdf": 130,
+      "text_length": 91,
+      "snippet": "128 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 130,
+      "page_num_pdf": 131,
+      "text_length": 41,
+      "snippet": "129 | Listen and tick the correct answers.",
+      "heading": "Listen and tick the correct answers.",
+      "num_lines": 2
+    },
+    {
+      "page_num_index": 131,
+      "page_num_pdf": 132,
+      "text_length": 295,
+      "snippet": "130 | Look at the pictures and circle the correct words. | Now listen and repeat. | Can I have an / some apples, please? | Can I have a / some onions, please? | Can I have a / some lemon, please?",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 132,
+      "page_num_pdf": 133,
+      "text_length": 301,
+      "snippet": "131 | Read the questions and tick the correct pictures. | A | B | A | B",
+      "heading": "Read the questions and tick the correct pictures.",
+      "num_lines": 21
+    },
+    {
+      "page_num_index": 133,
+      "page_num_pdf": 134,
+      "text_length": 90,
+      "snippet": "132 | At the toyshop | Listen and write the correct | words in the spaces. | alien | p",
+      "heading": "At the toyshop",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 134,
+      "page_num_pdf": 135,
+      "text_length": 20,
+      "snippet": "133 | r | t | b | r | s",
+      "heading": "",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 135,
+      "page_num_pdf": 136,
+      "text_length": 150,
+      "snippet": "134 | Listen and tick the | correct pictures. | A | A | A",
+      "heading": "Listen and tick the",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 136,
+      "page_num_pdf": 137,
+      "text_length": 258,
+      "snippet": "135 | Look at the pictures and circle the | correct words. | doll  /  ball | the moon  /  train | car  /  teddy bear",
+      "heading": "Look at the pictures and circle the",
+      "num_lines": 11
+    },
+    {
+      "page_num_index": 137,
+      "page_num_pdf": 138,
+      "text_length": 56,
+      "snippet": "136 | Listen and write the correct answers in the spaces.",
+      "heading": "Listen and write the correct answers in the spaces.",
+      "num_lines": 2
+    },
+    {
+      "page_num_index": 138,
+      "page_num_pdf": 139,
+      "text_length": 79,
+      "snippet": "137 | Look at the pictures and circle the | correct words. | Now listen and repeat.",
+      "heading": "Look at the pictures and circle the",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 139,
+      "page_num_pdf": 140,
+      "text_length": 41,
+      "snippet": "138 | Listen and tick the correct answers.",
+      "heading": "Listen and tick the correct answers.",
+      "num_lines": 2
+    },
+    {
+      "page_num_index": 140,
+      "page_num_pdf": 141,
+      "text_length": 261,
+      "snippet": "139 | Listen to the song and write the correct words in the spaces. | Colour in the three toys that you heard in the song. | Maria likes | , | but she doesn’t like",
+      "heading": "Listen to the song and write the correct words in the spaces.",
+      "num_lines": 16
+    },
+    {
+      "page_num_index": 141,
+      "page_num_pdf": 142,
+      "text_length": 204,
+      "snippet": "140 | Our hobbies | Listen and write the correct | words in the spaces. | ride a bike | w",
+      "heading": "Our hobbies",
+      "num_lines": 20
+    },
+    {
+      "page_num_index": 142,
+      "page_num_pdf": 143,
+      "text_length": 16,
+      "snippet": "141 | d | t | p | p | s",
+      "heading": "",
+      "num_lines": 7
+    },
+    {
+      "page_num_index": 143,
+      "page_num_pdf": 144,
+      "text_length": 276,
+      "snippet": "142 | Read the words and tick the correct pictures. | A | B | A | B",
+      "heading": "Read the words and tick the correct pictures.",
+      "num_lines": 22
+    },
+    {
+      "page_num_index": 144,
+      "page_num_pdf": 145,
+      "text_length": 156,
+      "snippet": "143 | Match the pictures to the correct words. | Now listen and repeat. | Look at the pictures and write the letters in the correct order. | Now listen and repeat.",
+      "heading": "Match the pictures to the correct words.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 145,
+      "page_num_pdf": 146,
+      "text_length": 114,
+      "snippet": "144 | Match the pictures to | the correct sentences. | Listen and tick the | correct sentences. | Now listen and repeat.",
+      "heading": "Match the pictures to",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 146,
+      "page_num_pdf": 147,
+      "text_length": 204,
+      "snippet": "145 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat. | There are four sentences . Mark the beginning | and end of each one and write them below. | Now listen and repeat.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 147,
+      "page_num_pdf": 148,
+      "text_length": 123,
+      "snippet": "146 | Now listen and repeat. | Look at the pictures and write the correct words in the spaces. | Do you like | watching football?",
+      "heading": "Now listen and repeat.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 148,
+      "page_num_pdf": 149,
+      "text_length": 157,
+      "snippet": "147 | Listen to the song | and write the correct | words in the spaces. | Listen and write the | correct answers in",
+      "heading": "Listen to the song",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 149,
+      "page_num_pdf": 150,
+      "text_length": 276,
+      "snippet": "148 | Review: What I like | 148 | Listen and read. | I’m Andy. I enjoy playing tennis. I like oranges | and pears, but I don’t like tomatoes.",
+      "heading": "Review: What I like",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 150,
+      "page_num_pdf": 151,
+      "text_length": 233,
+      "snippet": "149 | 149 | Write about the things you and | a friend like then draw a picture. | I’m | . I enjoy",
+      "heading": "Write about the things you and",
+      "num_lines": 23
+    },
+    {
+      "page_num_index": 151,
+      "page_num_pdf": 152,
+      "text_length": 96,
+      "snippet": "150 | Our party clothes | Listen and write the correct | words in the spaces. | watch | t",
+      "heading": "Our party clothes",
+      "num_lines": 13
+    },
+    {
+      "page_num_index": 152,
+      "page_num_pdf": 153,
+      "text_length": 214,
+      "snippet": "151 | b | j | g | s | b",
+      "heading": "",
+      "num_lines": 13
+    },
+    {
+      "page_num_index": 153,
+      "page_num_pdf": 154,
+      "text_length": 205,
+      "snippet": "152 | Look at the pictures and | circle the correct words. | Now listen and repeat. | Look at the pictures and | write the correct words",
+      "heading": "Look at the pictures and",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 154,
+      "page_num_pdf": 155,
+      "text_length": 244,
+      "snippet": "153 | Listen and tick the correct pictures. | Listen to the song and write the correct words in the spaces. | We’re at a | , | so let’s all",
+      "heading": "Listen and tick the correct pictures.",
+      "num_lines": 16
+    },
+    {
+      "page_num_index": 155,
+      "page_num_pdf": 156,
+      "text_length": 124,
+      "snippet": "154 | Look at the pictures and tick the correct sentences. | Now listen and repeat. | I’m wearing trousers. | I’m wearing trousers.",
+      "heading": "Look at the pictures and tick the correct sentences.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 156,
+      "page_num_pdf": 157,
+      "text_length": 168,
+      "snippet": "155 | There are four sentences. Mark the beginning | and end of each one and write them below. | Now listen and repeat. | Listen and match the names to the correct clothes.",
+      "heading": "There are four sentences. Mark the beginning",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 157,
+      "page_num_pdf": 158,
+      "text_length": 124,
+      "snippet": "156 | Look at the pictures and write the correct answers in the spaces. | Now listen and repeat. | Are you wearing | my trousers?",
+      "heading": "Look at the pictures and write the correct answers in the spaces.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 158,
+      "page_num_pdf": 159,
+      "text_length": 205,
+      "snippet": "157 | Look at the pictures and circle the correct words. | Now listen and repeat. | Match the pictures to the correct sentences. | Now listen and repeat. | 4 What a / What",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 159,
+      "page_num_pdf": 160,
+      "text_length": 106,
+      "snippet": "158 | Our day on the beach | Listen and write the correct | words in the spaces. | seagull | s",
+      "heading": "Our day on the beach",
+      "num_lines": 16
+    },
+    {
+      "page_num_index": 160,
+      "page_num_pdf": 161,
+      "text_length": 198,
+      "snippet": "159 | s | f | r | r | t",
+      "heading": "",
+      "num_lines": 25
+    },
+    {
+      "page_num_index": 161,
+      "page_num_pdf": 162,
+      "text_length": 103,
+      "snippet": "160 | Match the pictures to the correct words. | Now listen and repeat. | Listen and colour in the pictures.",
+      "heading": "Match the pictures to the correct words.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 162,
+      "page_num_pdf": 163,
+      "text_length": 160,
+      "snippet": "161 | Now listen and repeat. | Read the sentences and tick the correct pictures. | A | B | A",
+      "heading": "Now listen and repeat.",
+      "num_lines": 21
+    },
+    {
+      "page_num_index": 163,
+      "page_num_pdf": 164,
+      "text_length": 78,
+      "snippet": "162 | Look at the pictures and circle the correct words. | Now listen and repeat.",
+      "heading": "Look at the pictures and circle the correct words.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 164,
+      "page_num_pdf": 165,
+      "text_length": 101,
+      "snippet": "163 | Look at the pictures and write the correct words in the spaces. | Now listen and repeat. | football.",
+      "heading": "Look at the pictures and write the correct words in the spaces.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 165,
+      "page_num_pdf": 166,
+      "text_length": 103,
+      "snippet": "164 | Look at the pictures and tick the correct answers. | Now listen and repeat. | Is she playing football?",
+      "heading": "Look at the pictures and tick the correct answers.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 166,
+      "page_num_pdf": 167,
+      "text_length": 80,
+      "snippet": "165 | Listen and write the correct answers in the spaces. | Is he playing football?",
+      "heading": "Listen and write the correct answers in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 167,
+      "page_num_pdf": 168,
+      "text_length": 86,
+      "snippet": "166 | Lunch time | Listen and write the correct | words in the spaces. | pie | c",
+      "heading": "Lunch time",
+      "num_lines": 13
+    },
+    {
+      "page_num_index": 168,
+      "page_num_pdf": 169,
+      "text_length": 194,
+      "snippet": "167 | c | n | d | l | w",
+      "heading": "",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 169,
+      "page_num_pdf": 170,
+      "text_length": 157,
+      "snippet": "168 | Match the pictures to the correct words. | Now listen and repeat. | Look at the pictures and write the words | in the correct place on the crossword. | sweets",
+      "heading": "Match the pictures to the correct words.",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 170,
+      "page_num_pdf": 171,
+      "text_length": 88,
+      "snippet": "169 | Listen and match the questions to the correct answers. | I’d like some chips, please.",
+      "heading": "Listen and match the questions to the correct answers.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 171,
+      "page_num_pdf": 172,
+      "text_length": 78,
+      "snippet": "170 | Now listen and repeat. | Look at the pictures and circle the correct words.",
+      "heading": "Now listen and repeat.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 172,
+      "page_num_pdf": 173,
+      "text_length": 82,
+      "snippet": "171 | Listen and write the correct words in the spaces. | Would you like | some chips?",
+      "heading": "Listen and write the correct words in the spaces.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 173,
+      "page_num_pdf": 174,
+      "text_length": 137,
+      "snippet": "172 | Listen and write the correct words in the spaces. | 13 | 14 | 12 | 11",
+      "heading": "Listen and write the correct words in the spaces.",
+      "num_lines": 30
+    },
+    {
+      "page_num_index": 174,
+      "page_num_pdf": 175,
+      "text_length": 369,
+      "snippet": "173 | Listen and match the questions to the correct answers. | There are four sentences. Mark the beginning | and end of each one and write them below. | What’s for breakfast today, Mum? | 1 What’s for lunch today, Dad?",
+      "heading": "Listen and match the questions to the correct answers.",
+      "num_lines": 11
+    },
+    {
+      "page_num_index": 175,
+      "page_num_pdf": 176,
+      "text_length": 79,
+      "snippet": "174 | At the park | Listen and write the correct | words in the spaces. | boy | g",
+      "heading": "At the park",
+      "num_lines": 9
+    },
+    {
+      "page_num_index": 176,
+      "page_num_pdf": 177,
+      "text_length": 140,
+      "snippet": "175 | p | p | c | c | m",
+      "heading": "",
+      "num_lines": 10
+    },
+    {
+      "page_num_index": 177,
+      "page_num_pdf": 178,
+      "text_length": 149,
+      "snippet": "176 | Look at the pictures | and write the correct | words in the spaces. | Now listen and repeat. | Listen and tick the",
+      "heading": "Look at the pictures",
+      "num_lines": 15
+    },
+    {
+      "page_num_index": 178,
+      "page_num_pdf": 179,
+      "text_length": 161,
+      "snippet": "177 | Read the words and tick the correct pictures. | A | A | A | A",
+      "heading": "Read the words and tick the correct pictures.",
+      "num_lines": 17
+    },
+    {
+      "page_num_index": 179,
+      "page_num_pdf": 180,
+      "text_length": 71,
+      "snippet": "178 | Rewrite the questions in the correct order. | Now listen and repeat.",
+      "heading": "Rewrite the questions in the correct order.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 180,
+      "page_num_pdf": 181,
+      "text_length": 96,
+      "snippet": "179 | Listen and write the correct names in the spaces. | Listen again and colour in the pictures.",
+      "heading": "Listen and write the correct names in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 181,
+      "page_num_pdf": 182,
+      "text_length": 41,
+      "snippet": "180 | Listen and tick the correct answers.",
+      "heading": "Listen and tick the correct answers.",
+      "num_lines": 2
+    },
+    {
+      "page_num_index": 182,
+      "page_num_pdf": 183,
+      "text_length": 66,
+      "snippet": "181 | Listen and circle the correct words. | 3 Whose handbag is this?",
+      "heading": "Listen and circle the correct words.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 183,
+      "page_num_pdf": 184,
+      "text_length": 182,
+      "snippet": "182 | My day | Listen and write the correct | sentences in the spaces. | I get up. | I p",
+      "heading": "My day",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 184,
+      "page_num_pdf": 185,
+      "text_length": 175,
+      "snippet": "183 | I c | I w | I e | I g | I go home.         I make my bed.",
+      "heading": "",
+      "num_lines": 12
+    },
+    {
+      "page_num_index": 185,
+      "page_num_pdf": 186,
+      "text_length": 134,
+      "snippet": "184 | Look at the pictures and tick the correct sentences. | Now listen and repeat. | I learn English. | I clean my teeth. | I phone my friend.",
+      "heading": "Look at the pictures and tick the correct sentences.",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 186,
+      "page_num_pdf": 187,
+      "text_length": 83,
+      "snippet": "185 | Rewrite the sentences in the correct order. | Now listen and repeat. | clean | phone",
+      "heading": "Rewrite the sentences in the correct order.",
+      "num_lines": 5
+    },
+    {
+      "page_num_index": 187,
+      "page_num_pdf": 188,
+      "text_length": 91,
+      "snippet": "186 | Look at the clocks and write the correct answers in the spaces. | Now listen and repeat.",
+      "heading": "Look at the clocks and write the correct answers in the spaces.",
+      "num_lines": 3
+    },
+    {
+      "page_num_index": 188,
+      "page_num_pdf": 189,
+      "text_length": 105,
+      "snippet": "187 | Match the pictures to the correct words. | Now listen and repeat. | Listen and circle the correct words.",
+      "heading": "Match the pictures to the correct words.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 189,
+      "page_num_pdf": 190,
+      "text_length": 146,
+      "snippet": "188 | Read the sentences and write the correct words in the spaces. | Now listen and repeat. | When do you clean | your teeth? | I clean my teeth in the",
+      "heading": "Read the sentences and write the correct words in the spaces.",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 190,
+      "page_num_pdf": 191,
+      "text_length": 168,
+      "snippet": "189 | Now listen and repeat. | Look at the pictures and tick | the correct sentences. | She phones her friend. | She phone her friend.",
+      "heading": "Now listen and repeat.",
+      "num_lines": 8
+    },
+    {
+      "page_num_index": 191,
+      "page_num_pdf": 192,
+      "text_length": 178,
+      "snippet": "190 | Read the sentences and circle the correct words. | Write the letters in the correct order. | Now listen and repeat. | Now listen and repeat. | I phone my friend  at  /  on  Fridays.",
+      "heading": "Read the sentences and circle the correct words.",
+      "num_lines": 6
+    },
+    {
+      "page_num_index": 192,
+      "page_num_pdf": 193,
+      "text_length": 89,
+      "snippet": "191 | Listen and write the correct answers in the spaces. | I learn English | on Wednesdays.",
+      "heading": "Listen and write the correct answers in the spaces.",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 193,
+      "page_num_pdf": 194,
+      "text_length": 299,
+      "snippet": "192 | Review: Me and my day | 192 | Listen and read. | My name’s Maria. Today I’m wearing | a dress and shoes. My favourite food",
+      "heading": "Review: Me and my day",
+      "num_lines": 11
+    },
+    {
+      "page_num_index": 194,
+      "page_num_pdf": 195,
+      "text_length": 266,
+      "snippet": "193 | 193 | Write about the things you do then draw | a picture of your favourite foods. | My name’s | . Today I’m wearing",
+      "heading": "Write about the things you do then draw",
+      "num_lines": 20
+    },
+    {
+      "page_num_index": 195,
+      "page_num_pdf": 196,
+      "text_length": 111,
+      "snippet": "194 | Handwriting guide | To practise writing English letters, start at the red dot | and then follow the arrows.",
+      "heading": "Handwriting guide",
+      "num_lines": 4
+    },
+    {
+      "page_num_index": 196,
+      "page_num_pdf": 197,
+      "text_length": 4,
+      "snippet": "195",
+      "heading": "",
+      "num_lines": 1
+    },
+    {
+      "page_num_index": 197,
+      "page_num_pdf": 198,
+      "text_length": 4,
+      "snippet": "196",
+      "heading": "",
+      "num_lines": 1
+    },
+    {
+      "page_num_index": 198,
+      "page_num_pdf": 199,
+      "text_length": 4,
+      "snippet": "197",
+      "heading": "",
+      "num_lines": 1
+    },
+    {
+      "page_num_index": 199,
+      "page_num_pdf": 200,
+      "text_length": 4,
+      "snippet": "198",
+      "heading": "",
+      "num_lines": 1
+    },
+    {
+      "page_num_index": 200,
+      "page_num_pdf": 201,
+      "text_length": 560,
+      "snippet": "199 | 1 Maria | 2 Ben | 3 Max | 4 Andy | 5 Sofia",
+      "heading": "1 Maria",
+      "num_lines": 53
+    },
+    {
+      "page_num_index": 201,
+      "page_num_pdf": 202,
+      "text_length": 677,
+      "snippet": "200 | 5 playground | 6 letters | 7 numbers | 8 classmate | 9 cupboard",
+      "heading": "5 playground",
+      "num_lines": 56
+    },
+    {
+      "page_num_index": 202,
+      "page_num_pdf": 203,
+      "text_length": 711,
+      "snippet": "201 | 1 Let’s write! | 2 Let’s count! | 3 Let’s paint! | 4 Let’s read! | 5 Let’s play!",
+      "heading": "1 Let’s write!",
+      "num_lines": 63
+    },
+    {
+      "page_num_index": 203,
+      "page_num_pdf": 204,
+      "text_length": 378,
+      "snippet": "202 | 1 purple | 2 bag | 3 white | 4 notepad | 5 orange",
+      "heading": "1 purple",
+      "num_lines": 33
+    },
+    {
+      "page_num_index": 204,
+      "page_num_pdf": 205,
+      "text_length": 656,
+      "snippet": "203 | 9 bear | 0 frog | q snake | w polar bear | e bird",
+      "heading": "9 bear",
+      "num_lines": 77
+    },
+    {
+      "page_num_index": 205,
+      "page_num_pdf": 206,
+      "text_length": 772,
+      "snippet": "204 | 1 A    2 A    3 B    4 B    5 A | 1 My favourite animal is a lizard. | 2 My favourite animal is a bear. | 3 My favourite animal is a bird. | 4 My favourite animal is an elephant.",
+      "heading": "1 A    2 A    3 B    4 B    5 A",
+      "num_lines": 87
+    },
+    {
+      "page_num_index": 206,
+      "page_num_pdf": 207,
+      "text_length": 781,
+      "snippet": "205 | 1 She’s a doctor. | 2 He’s a teacher. | 3 She’s a chef. | 4 She’s a police officer. | 1 She’s a doctor.",
+      "heading": "1 She’s a doctor.",
+      "num_lines": 52
+    },
+    {
+      "page_num_index": 207,
+      "page_num_pdf": 208,
+      "text_length": 622,
+      "snippet": "206 | 1 Andy | 2 Andy | 3 Andy | 4 Maria | 5 Maria",
+      "heading": "1 Andy",
+      "num_lines": 49
+    },
+    {
+      "page_num_index": 208,
+      "page_num_pdf": 209,
+      "text_length": 684,
+      "snippet": "207 | 1 We’re happy. | 2 We’re thirsty. | 3 We’re really hot. | 1 We’re happy. | 2 They’re cold.",
+      "heading": "1 We’re happy.",
+      "num_lines": 48
+    },
+    {
+      "page_num_index": 209,
+      "page_num_pdf": 210,
+      "text_length": 700,
+      "snippet": "208 | 1 rabbit | 2 fish | 3 spider | 4 collar | 1 cat",
+      "heading": "1 rabbit",
+      "num_lines": 50
+    },
+    {
+      "page_num_index": 210,
+      "page_num_pdf": 211,
+      "text_length": 540,
+      "snippet": "209 | 1 long hair | 2 ear | 3 teeth | 4 body | 1 mouth",
+      "heading": "1 long hair",
+      "num_lines": 66
+    },
+    {
+      "page_num_index": 211,
+      "page_num_pdf": 212,
+      "text_length": 802,
+      "snippet": "210 | Clap your hands, | touch your nose, | move your feet, | point your toes! | Point one finger,",
+      "heading": "Clap your hands,",
+      "num_lines": 56
+    },
+    {
+      "page_num_index": 212,
+      "page_num_pdf": 213,
+      "text_length": 825,
+      "snippet": "211 | 1 in front of | 2 between | 3 next to | 1 It’s behind the green car. | 2 It’s in front of the lake.",
+      "heading": "1 in front of",
+      "num_lines": 60
+    },
+    {
+      "page_num_index": 213,
+      "page_num_pdf": 214,
+      "text_length": 732,
+      "snippet": "212 | 1 The cat is in the bath. | 2 The plants are under the window. | 3 The cat is on the mat. | 4 The bookcase is under the lights. | 5 The flowers are on the table.",
+      "heading": "1 The cat is in the bath.",
+      "num_lines": 70
+    },
+    {
+      "page_num_index": 214,
+      "page_num_pdf": 215,
+      "text_length": 742,
+      "snippet": "213 | 1 pond | 2 tractor 3 the sun | 4 tail | 5 tree | 1 field",
+      "heading": "1 pond",
+      "num_lines": 45
+    },
+    {
+      "page_num_index": 215,
+      "page_num_pdf": 216,
+      "text_length": 715,
+      "snippet": "214 | 1 B    2 A    3 B    4 B    5 B | 1 jump | 2 swim | 3 play tennis | 4 play ice hockey",
+      "heading": "1 B    2 A    3 B    4 B    5 B",
+      "num_lines": 46
+    },
+    {
+      "page_num_index": 216,
+      "page_num_pdf": 217,
+      "text_length": 649,
+      "snippet": "215 | 1 grapes | 2 lemons | 3 bananas | 4 limes | 5 kiwis",
+      "heading": "1 grapes",
+      "num_lines": 45
+    },
+    {
+      "page_num_index": 217,
+      "page_num_pdf": 218,
+      "text_length": 757,
+      "snippet": "216 | 1 Can I have some onions, please? | 2 Can I have a lemon, please? | 3 Can I have some pears, please? | 4 Can I have an orange, please? | 5 Can I have some carrots, please?",
+      "heading": "1 Can I have some onions, please?",
+      "num_lines": 48
+    },
+    {
+      "page_num_index": 218,
+      "page_num_pdf": 219,
+      "text_length": 610,
+      "snippet": "217 | Maria likes dolls, | but she doesn’t like puppets. | Andy likes cars, | but he doesn’t like rockets. | I like trains and video games,",
+      "heading": "Maria likes dolls,",
+      "num_lines": 36
+    },
+    {
+      "page_num_index": 219,
+      "page_num_pdf": 220,
+      "text_length": 808,
+      "snippet": "218 | 1 I like reading. | 2 I don’t like singing. | 3 I don’t like painting. | 4 I like dancing. | 1 I like drawing pictures.",
+      "heading": "1 I like reading.",
+      "num_lines": 50
+    },
+    {
+      "page_num_index": 220,
+      "page_num_pdf": 221,
+      "text_length": 798,
+      "snippet": "219 | 1 glasses 2 T-shirt 3 shoe | 4 skirt | 5 handbag | 1 It’s a watch. | 2 It’s a shirt.",
+      "heading": "1 glasses 2 T-shirt 3 shoe",
+      "num_lines": 43
+    },
+    {
+      "page_num_index": 221,
+      "page_num_pdf": 222,
+      "text_length": 545,
+      "snippet": "220 | 1 seagull | 2 ship | 3 surf | 4 jellyfish | 5 fly a kite",
+      "heading": "1 seagull",
+      "num_lines": 38
+    },
+    {
+      "page_num_index": 222,
+      "page_num_pdf": 223,
+      "text_length": 875,
+      "snippet": "221 | 3 He’s playing football. | 4 She’s reading a book. | 5 He’s listening to music. | 1 No, he isn’t. | 2 Yes, he is.",
+      "heading": "3 He’s playing football.",
+      "num_lines": 58
+    },
+    {
+      "page_num_index": 223,
+      "page_num_pdf": 224,
+      "text_length": 641,
+      "snippet": "222 | 7 pasta | 8 dinner | 9 rice | 0 beans | q fish",
+      "heading": "7 pasta",
+      "num_lines": 49
+    },
+    {
+      "page_num_index": 224,
+      "page_num_pdf": 225,
+      "text_length": 730,
+      "snippet": "223 | 6 I learn English. | 7 I eat lunch. | 8 I go home. | 9 I phone my friend. | 0 I go swimming.",
+      "heading": "6 I learn English.",
+      "num_lines": 45
+    },
+    {
+      "page_num_index": 225,
+      "page_num_pdf": 226,
+      "text_length": 1079,
+      "snippet": "224 | 1 In the afternoon | 2 In the evening | 3 At night | 1 I walk to school in the morning. | 2 I eat dinner in the evening.",
+      "heading": "1 In the afternoon",
+      "num_lines": 40
+    }
+  ]
+}

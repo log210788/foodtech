@@ -1,0 +1,650 @@
+{
+  "page_12": {
+    "type": "dragdrop",
+    "instruction": "Drag names from the pool onto the matching labels.",
+    "targets": [
+      {
+        "id": "p12_t1",
+        "left": 28.5,
+        "top": 86.8,
+        "width": 15,
+        "height": 4.8,
+        "answer": "Ben",
+        "label": "Ben (B...)"
+      },
+      {
+        "id": "p12_t2",
+        "left": 68,
+        "top": 86.8,
+        "width": 15,
+        "height": 4.8,
+        "answer": "Max",
+        "label": "Max (M...)"
+      }
+    ],
+    "wordPool": [
+      "Ben",
+      "Max"
+    ],
+    "inputs": [
+      {
+        "id": "box_mrac11ge",
+        "type": "audio",
+        "left": 83.81,
+        "top": 0.58,
+        "width": 13.9,
+        "height": 11.11,
+        "placeholder": "10",
+        "answer": "2",
+        "options": null,
+        "groupId": null,
+        "label": "10"
+      }
+    ]
+  },
+  "page_13": {
+    "type": "dragdrop",
+    "instruction": "Drag the names from the word pool and drop them onto the correct children!",
+    "wordPool": [
+      "Andy",
+      "Sofia",
+      "Sara"
+    ],
+    "targets": [
+      {
+        "id": "p13_t1",
+        "left": 23.0,
+        "top": 86.8,
+        "width": 15.0,
+        "height": 4.8,
+        "answer": "Andy",
+        "label": "Andy (A...)"
+      },
+      {
+        "id": "p13_t2",
+        "left": 46.5,
+        "top": 86.8,
+        "width": 15.0,
+        "height": 4.8,
+        "answer": "Sofia",
+        "label": "Sofia (S...)"
+      },
+      {
+        "id": "p13_t3",
+        "left": 76.0,
+        "top": 86.8,
+        "width": 15.0,
+        "height": 4.8,
+        "answer": "Sara",
+        "label": "Sara (S...)"
+      }
+    ]
+  },
+  "page_14": {
+    "type": "inputs",
+    "instruction": "Fill in the correct answers in the blanks.",
+    "wordPool": null,
+    "inputs": [
+      {
+        "id": "box_mr63koz8",
+        "type": "select",
+        "left": 69.74,
+        "top": 32.67,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "I'm",
+        "options": [
+          "I'm",
+          "Maria",
+          "Max",
+          "Hello",
+          "name's"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr63kpfg",
+        "type": "select",
+        "left": 31.87,
+        "top": 47.81,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Maria",
+        "options": [
+          "I'm",
+          "Maria",
+          "Max",
+          "Hello",
+          "name's"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr63kpof",
+        "type": "select",
+        "left": 66.17,
+        "top": 48.04,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Hello",
+        "options": [
+          "I'm",
+          "Maria",
+          "Max",
+          "Hello",
+          "name's"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr63kpzg",
+        "type": "select",
+        "left": 72.26,
+        "top": 18.14,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "name's",
+        "options": [
+          "I'm",
+          "Maria",
+          "Max",
+          "Hello",
+          "name's"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr63kq5f",
+        "type": "select",
+        "left": 30.29,
+        "top": 32.58,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Max",
+        "options": [
+          "I'm",
+          "Maria",
+          "Max",
+          "Hello",
+          "name's"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_p14_find_max",
+        "type": "vertical-select",
+        "left": 12.0,
+        "top": 72.0,
+        "width": 10.0,
+        "height": 8.0,
+        "placeholder": "Max",
+        "answer": "Max",
+        "options": [
+          "Max",
+          "Sara"
+        ],
+        "groupId": null,
+        "label": "Max"
+      },
+      {
+        "id": "box_p14_find_sara",
+        "type": "vertical-select",
+        "left": 30.0,
+        "top": 72.0,
+        "width": 10.0,
+        "height": 8.0,
+        "placeholder": "Sara",
+        "answer": "Sara",
+        "options": [
+          "Max",
+          "Sara"
+        ],
+        "groupId": null,
+        "label": "Sara"
+      }
+    ]
+  },
+  "page_15": {
+    "type": "inputs",
+    "instruction": "Fill in the correct answers in the blanks.",
+    "wordPool": null,
+    "inputs": [
+      {
+        "id": "p15_q1_o1",
+        "type": "choice",
+        "groupId": "p15_q1",
+        "value": "Andy",
+        "answer": "Andy",
+        "left": 23.61,
+        "top": 56.55,
+        "width": 9.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q1_o2",
+        "type": "choice",
+        "groupId": "p15_q1",
+        "value": "Max",
+        "answer": "Andy",
+        "left": 23.28,
+        "top": 29.89,
+        "width": 9.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q2_o1",
+        "type": "choice",
+        "groupId": "p15_q2",
+        "value": "Sara",
+        "answer": "Sara",
+        "left": 34.46,
+        "top": 43.7,
+        "width": 9.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q3_o1",
+        "type": "choice",
+        "groupId": "p15_q3",
+        "value": "Max",
+        "answer": "Max",
+        "left": 33.74,
+        "top": 56.89,
+        "width": 9.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q4_o1",
+        "type": "choice",
+        "groupId": "p15_q4",
+        "value": "Maria",
+        "answer": "Maria",
+        "left": 22.45,
+        "top": 43.72,
+        "width": 10.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q4_o2",
+        "type": "choice",
+        "groupId": "p15_q4",
+        "value": "Sofia",
+        "answer": "Maria",
+        "left": 23.12,
+        "top": 69.87,
+        "width": 10.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q5_o1",
+        "type": "choice",
+        "groupId": "p15_q5",
+        "value": "Sofia",
+        "answer": "Sofia",
+        "left": 34.98,
+        "top": 69.94,
+        "width": 10.5,
+        "height": 4.5
+      },
+      {
+        "id": "p15_q5_o2",
+        "type": "choice",
+        "groupId": "p15_q5",
+        "value": "Sara",
+        "answer": "Sofia",
+        "left": 32.58,
+        "top": 83.4,
+        "width": 10.5,
+        "height": 4.5
+      },
+      {
+        "id": "box_mr63axqo",
+        "type": "choice",
+        "left": 20.62,
+        "top": 83.59,
+        "width": 10.0,
+        "height": 4.0,
+        "placeholder": "Ben",
+        "answer": "Sofia",
+        "options": null,
+        "groupId": "p15_q5",
+        "label": "Ben",
+        "value": "Ben"
+      },
+      {
+        "id": "box_mr63aywf",
+        "type": "choice",
+        "left": 33.99,
+        "top": 30.09,
+        "width": 10.0,
+        "height": 4.0,
+        "placeholder": "Sofia",
+        "answer": "Andy",
+        "options": null,
+        "groupId": "p15_q1",
+        "label": "Sofia",
+        "value": "Sofia"
+      }
+    ]
+  },
+  "page_16": {
+    "type": "inputs",
+    "instruction": "Fill in the correct answers in the blanks.",
+    "wordPool": null,
+    "inputs": [
+      {
+        "id": "box_mr64do9x",
+        "type": "select",
+        "left": 73.57,
+        "top": 84.43,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Six",
+        "options": [
+          "Choose...",
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr64dpev",
+        "type": "select",
+        "left": 43.8,
+        "top": 84.44,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Four",
+        "options": [
+          "Choose...",
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr64dplx",
+        "type": "select",
+        "left": 14.06,
+        "top": 84.41,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Five",
+        "options": [
+          "Choose...",
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr64dpro",
+        "type": "select",
+        "left": 73.41,
+        "top": 64.39,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "Two",
+        "options": [
+          "Choose...",
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr64dpzh",
+        "type": "select",
+        "left": 43.96,
+        "top": 64.27,
+        "width": 15.0,
+        "height": 4.0,
+        "placeholder": "Write...",
+        "answer": "One",
+        "options": [
+          "Choose...",
+          "One",
+          "Two",
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      }
+    ]
+  },
+  "page_18": {
+    "type": "inputs",
+    "instruction": "Fill in the correct answers in the blanks.",
+    "wordPool": null,
+    "inputs": [
+      {
+        "id": "box_mr64vwha",
+        "type": "select",
+        "left": 83.05,
+        "top": 18.47,
+        "width": 15,
+        "height": 4,
+        "placeholder": "",
+        "answer": "number",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": ""
+      },
+      {
+        "id": "box_mr656v28",
+        "type": "select",
+        "left": 76.51,
+        "top": 87.47,
+        "width": 15,
+        "height": 4,
+        "placeholder": "Write...",
+        "answer": "classmate",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr656vaf",
+        "type": "select",
+        "left": 67.69,
+        "top": 46.44,
+        "width": 15,
+        "height": 4,
+        "placeholder": "Write...",
+        "answer": "teacher",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr656vlr",
+        "type": "select",
+        "left": 21.67,
+        "top": 46.39,
+        "width": 15,
+        "height": 4,
+        "placeholder": "Write...",
+        "answer": "letters",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      }
+    ]
+  },
+  "page_19": {
+    "type": "inputs",
+    "instruction": "Fill in the correct answers in the blanks.",
+    "wordPool": null,
+    "inputs": [
+      {
+        "id": "box_mr65ctas",
+        "type": "select",
+        "left": 45.33,
+        "top": 78.8,
+        "width": 12.79,
+        "height": 4.15,
+        "placeholder": "Write...",
+        "answer": "book",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr65ctgu",
+        "type": "select",
+        "left": 8.82,
+        "top": 49.86,
+        "width": 22.99,
+        "height": 3.33,
+        "placeholder": "Write...",
+        "answer": "cupboard",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr65ctmr",
+        "type": "select",
+        "left": 21.96,
+        "top": 36.64,
+        "width": 15,
+        "height": 4,
+        "placeholder": "Write...",
+        "answer": "tablet",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      },
+      {
+        "id": "box_mr65ctsk",
+        "type": "select",
+        "left": 45.37,
+        "top": 21.32,
+        "width": 18.26,
+        "height": 3.99,
+        "placeholder": "Write...",
+        "answer": "alphabet",
+        "options": [
+          "letters",
+          "teacher",
+          "classmate",
+          "numbers",
+          "board",
+          "tablet",
+          "book",
+          "alphabet",
+          "cupboard"
+        ],
+        "groupId": null,
+        "label": "Write..."
+      }
+    ]
+  }
+}

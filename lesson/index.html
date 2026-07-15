@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online ESL Lesson Engine</title>
+  <meta name="description" content="A highly visual, interactive, and presentation-ready Online ESL Lesson Engine. Designed for live screen-sharing.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="app-container">
+    
+    <!-- LEFT SIDEBAR: LESSON SELECTION -->
+    <aside id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-container">
+          <span class="logo-icon">🚀</span>
+          <span class="logo-text">ESL Engine</span>
+        </div>
+        <button id="close-sidebar-btn" class="close-sidebar-btn" aria-label="Close Sidebar">✕</button>
+      </div>
+      <div id="sidebar-content" class="sidebar-content">
+        <!-- Dynamically populated from data.js -->
+      </div>
+    </aside>
+
+    <!-- RIGHT MAIN WORKSPACE -->
+    <main id="workspace">
+      
+      <!-- TOP NAVIGATION & MODE SELECTOR -->
+      <header class="workspace-header">
+        <div class="header-left">
+          <button id="toggle-sidebar-btn" class="toggle-sidebar-btn" title="Toggle Sidebar">
+            ☰
+          </button>
+          <div class="lesson-info">
+            <span id="lesson-unit-title">Unit Title</span>
+            <h1 id="lesson-title">Lesson Title</h1>
+          </div>
+        </div>
+
+        <!-- Segmented Game Mode Selector -->
+        <nav class="mode-selector" aria-label="Game Modes">
+          <button id="mode-btn-flashcards" class="mode-btn active">
+            📇 Flashcards
+          </button>
+          <button id="mode-btn-unscrambler" class="mode-btn">
+            🧩 Unscrambler
+          </button>
+          <button id="mode-btn-arcade" class="mode-btn">
+            🎮 Word Arcade
+          </button>
+        </nav>
+      </header>
+
+      <!-- ACTIVE GAME CANVAS -->
+      <section id="game-viewport" class="game-viewport">
+        <!-- Dynamically rendered based on active mode and selected lesson -->
+      </section>
+
+      <!-- IN-GAME MASCOT (OLIVER THE OWL) -->
+      <div class="mascot-container" id="mascot-container">
+        <div class="mascot-bubble" id="mascot-bubble">
+          Hi! Let's learn together! 🦉
+        </div>
+        <span class="mascot-character" id="mascot-character">🦉</span>
+      </div>
+
+      <!-- LIVE STREAM CONTROLS (ZOOM / TIKTOK LIVE OPTIMIZATION TOOLBAR) -->
+      <footer class="stream-bar">
+        <div id="live-mode-indicator">Live Mode: OFF</div>
+        <div class="stream-controls">
+          <button id="stream-toggle" class="stream-toggle-btn">
+            📺 Toggle Presentation Mode (Big Fonts)
+          </button>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- DECORATIVE BACKGROUND ELEMENTS -->
+  <div class="cloud-bg" style="top: 8%; left: 5%; width: 120px; height: 120px; opacity: 0.15;"></div>
+  <div class="cloud-bg" style="top: 50%; left: 85%; width: 160px; height: 160px; opacity: 0.1;"></div>
+  <div class="cloud-bg" style="bottom: 12%; left: 20%; width: 90px; height: 90px; opacity: 0.15;"></div>
+
+  <!-- LOAD CONTENT DATA AND ENGINE -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+

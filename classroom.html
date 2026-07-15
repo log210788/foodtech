@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Interactive Live ESL Classroom for Teacher Lewis. Sync answers, draw, and match pages in real time over a Preply call.">
+    <title>Teacher Lewis | Live Interactive Classroom</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Plus+Jakarta+Sans:wght@300..800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Classroom Styles -->
+    <link rel="stylesheet" href="classroom.css?v=8">
+</head>
+<body class="kids-theme">
+
+    <!-- JOIN SETUP OVERLAY (Visible by Default) -->
+    <div id="join-portal" class="join-portal-overlay">
+        <div class="join-card">
+            <div class="join-header">
+                <span class="portal-emoji">🎒</span>
+                <h2>Interactive English Classroom</h2>
+                <p>Collaborative learning platform for Teacher Lewis & Students</p>
+            </div>
+            
+            <div class="role-selector">
+                <button type="button" class="role-btn active" id="role-teacher-btn" onclick="selectRole('teacher')">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                    <span>Teacher Lewis</span>
+                </button>
+                <button type="button" class="role-btn" id="role-student-btn" onclick="selectRole('student')">
+                    <i class="fa-solid fa-child"></i>
+                    <span>ESL Student</span>
+                </button>
+            </div>
+            
+            <form id="join-form" onsubmit="handleJoinClass(event)">
+                <div class="form-group">
+                    <label for="user-name">Your Name</label>
+                    <input type="text" id="user-name" required placeholder="Enter name..." value="Teacher Lewis">
+                </div>
+                
+                <div class="form-group">
+                    <label for="room-id">Classroom ID (Room Code)</label>
+                    <input type="text" id="room-id" required placeholder="e.g. class-101" value="class-lewis">
+                    <small>Share this code with your student to connect in real-time!</small>
+                </div>
+                
+                <div class="join-actions">
+                    <button type="submit" class="btn btn-primary btn-large">
+                        <i class="fa-solid fa-door-open"></i> Join Classroom
+                    </button>
+                    <button type="button" class="btn btn-secondary" onclick="joinSolo()">
+                        <i class="fa-solid fa-user-ninja"></i> Solo Practice Mode
+                    </button>
+                </div>
+            </form>
+            
+            <div class="join-footer">
+                <p><i class="fa-solid fa-circle-info"></i> <strong>Pro-Tip:</strong> To test syncing locally on one computer, open two tabs side-by-side! Set one to <strong>Teacher</strong> and the other to <strong>Student</strong> using the same Classroom ID.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CLASSROOM APP INTERFACE (Hidden until join) -->
+    <div id="app-container" class="app-layout" style="display: none;">
+        
+        <!-- SIDEBAR: BOOK NAVIGATION -->
+        <aside id="sidebar-chapters" class="sidebar chapters-sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fa-solid fa-book-open-reader"></i> Book Units</h3>
+                <button class="sidebar-close-btn" onclick="toggleSidebar('chapters')"><i class="fa-solid fa-chevron-left"></i></button>
+            </div>
+            <div class="sidebar-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" id="chapter-search" placeholder="Search units or pages..." oninput="filterChapters()">
+            </div>
+            <div class="chapters-list" id="chapters-list-container">
+                <!-- Dynamically populated from book_structure.json -->
+                <div class="loading-placeholder">Loading book outlines...</div>
+            </div>
+        </aside>
+
+        <!-- MAIN VIEW AREA -->
+        <main class="main-workspace">
+            
+            <!-- NAVBAR CONTROLS -->
+            <header class="workspace-header">
+                <div class="header-left">
+                    <button class="icon-btn toggle-sidebar-btn" onclick="toggleSidebar('chapters')" title="Toggle Book Units">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+                    <a href="index.html" class="workspace-logo">
+                        <span class="logo-emoji">🎒</span>
+                        <span class="logo-txt">Teacher Lewis Classroom</span>
+                    </a>
+                </div>
+                
+                <div class="page-navigation-container">
+                    <button class="nav-btn prev-page-btn" id="prev-page-btn" onclick="navigatePage(-1)">
+                        <i class="fa-solid fa-circle-chevron-left"></i> <span class="nav-btn-text">Prev</span>
+                    </button>
+                    <div class="page-indicator">
+                        <span class="page-label">Page</span>
+                        <input type="number" id="current-page-input" value="12" min="1" max="226" onchange="jumpToPage(this.value)">
+                        <span id="total-pages-label">/ 226</span>
+                    </div>
+                    <button class="nav-btn next-page-btn" id="next-page-btn" onclick="navigatePage(1)">
+                        <span class="nav-btn-text">Next</span> <i class="fa-solid fa-circle-chevron-right"></i>
+                    </button>
+                    <span class="nav-separator" style="border-left: 1px solid var(--color-border); height: 20px; margin: 0 4px;"></span>
+                    <button class="nav-btn toggle-view-btn" id="side-by-side-btn" onclick="toggleSideBySide()" title="Toggle Side-by-Side Spread View">
+                        <i class="fa-solid fa-book-open"></i> <span class="nav-btn-text">Spread View</span>
+                    </button>
+                </div>
+                
+                <div class="header-right">
+                    <!-- CONNECTION STATE -->
+                    <div class="connection-status connected" id="connection-indicator">
+                        <span class="pulse-dot"></span>
+                        <span id="connection-text">Local Sync Mode</span>
+                    </div>
+                    <button class="icon-btn toggle-session-btn" onclick="toggleSidebar('session')" title="Toggle Live Session">
+                        <i class="fa-solid fa-users"></i>
+                    </button>
+                    <button class="icon-btn settings-btn" onclick="toggleSettingsModal()" title="Firebase Settings & Editor Mode">
+                        <i class="fa-solid fa-gear"></i>
+                    </button>
+                </div>
+            </header>
+
+            <!-- WORKSPACE TOOLBAR -->
+            <section class="workspace-toolbar">
+                <!-- DRAWING CONTROLS -->
+                <div class="toolbar-group">
+                    <span class="group-title">Drawing Pen</span>
+                    <button class="tool-btn active" id="tool-draw" onclick="selectTool('draw')" title="Draw (Pen)">
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </button>
+                    <button class="tool-btn" id="tool-highlight" onclick="selectTool('highlight')" title="Highlighter">
+                        <i class="fa-solid fa-highlighter"></i>
+                    </button>
+                    <button class="tool-btn" id="tool-eraser" onclick="selectTool('eraser')" title="Eraser">
+                        <i class="fa-solid fa-eraser"></i>
+                    </button>
+                    <button class="btn btn-danger-outline btn-small" onclick="clearDrawings()" title="Clear drawing overlay for everyone">
+                        <i class="fa-solid fa-trash-can"></i> Clear
+                    </button>
+                </div>
+
+                <!-- COLOR & BRUSH SIZE -->
+                <div class="toolbar-group">
+                    <span class="group-title">Color</span>
+                    <div class="color-palette">
+                        <button class="color-btn active" style="background-color: #ff5a1f;" onclick="selectColor('#ff5a1f')"></button>
+                        <button class="color-btn" style="background-color: #00d1b2;" onclick="selectColor('#00d1b2')"></button>
+                        <button class="color-btn" style="background-color: #4a90e2;" onclick="selectColor('#4a90e2')"></button>
+                        <button class="color-btn" style="background-color: #f5a623;" onclick="selectColor('#f5a623')"></button>
+                        <button class="color-btn" style="background-color: #2b2b2b;" onclick="selectColor('#2b2b2b')"></button>
+                        <input type="color" id="custom-color-picker" onchange="selectColor(this.value)">
+                    </div>
+                    
+                    <div class="brush-slider-container">
+                        <i class="fa-solid fa-paint-brush brush-icon-size"></i>
+                        <input type="range" id="brush-size-slider" min="2" max="25" value="5" oninput="updateBrushSize(this.value)">
+                        <span id="brush-size-val">5px</span>
+                    </div>
+                </div>
+
+                <!-- CLASSROOM EVALUATION ACTIONS -->
+                <div class="toolbar-group layout-actions">
+                    <span class="group-title">Class Tools</span>
+                    
+                    <!-- Teacher Only buttons -->
+                    <div class="teacher-only-row" id="teacher-actions">
+                        <button class="btn btn-secondary btn-small" onclick="checkClassAnswers()">
+                            <i class="fa-solid fa-spell-check"></i> <span class="btn-text">Check Answers</span>
+                        </button>
+                        <button class="btn btn-dark btn-small" onclick="revealClassAnswers()">
+                            <i class="fa-solid fa-eye"></i> <span class="btn-text">Show Answers</span>
+                        </button>
+                        <button class="btn btn-warning-outline btn-small" onclick="resetClassAnswers()">
+                            <i class="fa-solid fa-arrows-rotate"></i> <span class="btn-text">Reset</span>
+                        </button>
+                    </div>
+
+                    <!-- Sync options -->
+                    <div class="sync-toggles">
+                        <!-- Student Only Follow Switch -->
+                        <div class="toggle-control student-only" id="student-follow-wrapper">
+                            <input type="checkbox" id="follow-teacher-checkbox" checked onchange="toggleFollowTeacher(this.checked)">
+                            <label for="follow-teacher-checkbox">Follow Teacher</label>
+                        </div>
+                        
+                        <!-- Teacher Lock Drawing -->
+                        <div class="toggle-control teacher-only" id="teacher-lock-draw-wrapper">
+                            <input type="checkbox" id="lock-student-draw-checkbox" onchange="toggleLockStudentDrawing(this.checked)">
+                            <label for="lock-student-draw-checkbox">Lock Student Drawing</label>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- INSTRUCTION BOARD (Shows question tasks) -->
+            <div class="instruction-bar" id="instruction-bar">
+                <i class="fa-solid fa-circle-question info-icon"></i>
+                <p id="instruction-text">Double-click names from the pool below and drag them onto the children in the picture.</p>
+            </div>
+
+            <!-- THE VIEWPORT STAGE -->
+            <div class="viewport-stage" id="viewport-stage">
+                
+                <!-- LEFT/SINGLE PAGE CONTAINER -->
+                <div class="page-aspect-container" id="page-container-left">
+                    <img src="pages/page_012.jpg" alt="Left Book Page" id="book-page-image-left" onerror="handlePageImageError(this)">
+                    <canvas id="drawing-canvas-left"></canvas>
+                    <div class="interactive-overlay-container" id="interactive-overlay-container-left"></div>
+                    <div class="page-loading-overlay" id="page-loading-overlay-left" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Loading Page...</p>
+                    </div>
+                </div>
+
+                <!-- RIGHT PAGE CONTAINER -->
+                <div class="page-aspect-container" id="page-container-right" style="display: none;">
+                    <img src="pages/page_013.jpg" alt="Right Book Page" id="book-page-image-right" onerror="handlePageImageError(this)">
+                    <canvas id="drawing-canvas-right"></canvas>
+                    <div class="interactive-overlay-container" id="interactive-overlay-container-right"></div>
+                    <div class="page-loading-overlay" id="page-loading-overlay-right" style="display: none;">
+                        <div class="spinner"></div>
+                        <p>Loading Page...</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- DRAG DROP WORD POOL CONTAINER (Only displays on drag-and-drop pages) -->
+            <section class="word-pool-section" id="word-pool-section">
+                <div class="word-pool-header">
+                    <h4><i class="fa-solid fa-puzzle-piece"></i> Word Pool</h4>
+                    <span class="pool-tip">Drag words from here onto the page slots:</span>
+                </div>
+                <div class="word-pool-cards" id="word-pool-container">
+                    <!-- Draggable words populated dynamically -->
+                </div>
+            </section>
+        </main>
+
+        <!-- SIDEBAR: ROOM SETTINGS & PARTICIPANTS -->
+        <aside id="sidebar-session" class="sidebar session-sidebar">
+            <div class="sidebar-header">
+                <h3><i class="fa-solid fa-users-viewfinder"></i> Live Session</h3>
+                <button class="sidebar-close-btn" onclick="toggleSidebar('session')"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            
+            <div class="session-section">
+                <h4>Room Code: <span class="room-badge" id="session-room-id">class-lewis</span></h4>
+                <div class="participants-list-box">
+                    <p class="section-sub">Active in Class:</p>
+                    <ul class="participants-list" id="participants-list">
+                        <li><i class="fa-solid fa-chalkboard-user"></i> Teacher Lewis <span class="active-badge">You</span></li>
+                        <li class="empty-list-placeholder"><i class="fa-solid fa-user-clock"></i> Waiting for student...</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="session-section flex-grow">
+                <h4>Classroom Guide</h4>
+                <ul class="tips-list">
+                    <li><i class="fa-solid fa-circle-dot color-teal"></i> Use the <strong>Pen</strong> to draw connection lines or circle items.</li>
+                    <li><i class="fa-solid fa-circle-dot color-coral"></i> Use the <strong>Highlighter</strong> to highlight vocabulary texts.</li>
+                    <li><i class="fa-solid fa-circle-dot color-blue"></i> Click <strong>Check Answers</strong> to grade student inputs in real-time.</li>
+                    <li><i class="fa-solid fa-circle-dot color-orange"></i> Enable <strong>Authoring Mode</strong> in Settings to visually add inputs onto pages.</li>
+                </ul>
+            </div>
+
+            <div class="session-footer">
+                <button class="btn btn-dark-outline btn-full" onclick="toggleSettingsModal()">
+                    <i class="fa-solid fa-gears"></i> Setup Real Firebase
+                </button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- SETTINGS / DATABASE SETUP MODAL -->
+    <div class="modal" id="settingsModal">
+        <div class="modal-content settings-modal-content">
+            <span class="close-modal" onclick="toggleSettingsModal()">&times;</span>
+            <div class="modal-header">
+                <h2>Classroom Configuration</h2>
+                <p>Enable cross-device database syncing and editor capabilities</p>
+            </div>
+            
+            <div class="tabs-header">
+                <button class="tab-header-btn active" id="tab-firebase-btn" onclick="switchSettingsTab('firebase')">
+                    <i class="fa-solid fa-fire"></i> Firebase Sync Setup
+                </button>
+                <button class="tab-header-btn" id="tab-editor-btn" onclick="switchSettingsTab('editor')">
+                    <i class="fa-solid fa-toolbox"></i> Authoring / Editor
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <!-- TAB 1: FIREBASE CONFIG -->
+                <div class="settings-tab-view active" id="tab-view-firebase">
+                    <p class="modal-info">To run synchronized lessons across different computers/devices, set up a free <strong>Firebase Realtime Database</strong> and paste the configuration snippet here.</p>
+                    
+                    <form id="firebase-config-form" onsubmit="saveFirebaseConfig(event)">
+                        <div class="form-group">
+                            <label for="fb-config-text">Firebase JavaScript SDK Config JSON</label>
+                            <textarea id="fb-config-text" placeholder='{&#10;  "apiKey": "AIzaSy...",&#10;  "authDomain": "...",&#10;  "databaseURL": "https://...",&#10;  "projectId": "...",&#10;  "storageBucket": "...",&#10;  "messagingSenderId": "...",&#10;  "appId": "..."&#10;}' rows="8"></textarea>
+                        </div>
+                        
+                        <div class="firebase-buttons">
+                            <button type="submit" class="btn btn-primary"><i class="fa-solid fa-floppy-disk"></i> Save Config</button>
+                            <button type="button" class="btn btn-danger-outline" onclick="clearFirebaseConfig()"><i class="fa-solid fa-trash-can"></i> Clear & Use Local Sync</button>
+                        </div>
+                    </form>
+                    
+                    <div class="help-box">
+                        <h5>How to get free Firebase config?</h5>
+                        <ol>
+                            <li>Go to <a href="https://console.firebase.google.com/" target="_blank">Firebase Console</a> and click "Add Project".</li>
+                            <li>Add a web app (click the <code>&lt;/&gt;</code> icon) to get the Config Object config.</li>
+                            <li>In the Firebase sidebar, go to **Build > Realtime Database**, click "Create Database", and select test mode rules.</li>
+                            <li>Copy and paste the configuration JSON here!</li>
+                        </ol>
+                    </div>
+                </div>
+
+                <!-- TAB 2: EDITOR / AUTHORING -->
+                <div class="settings-tab-view" id="tab-view-editor">
+                    <p class="modal-info"><strong>Authoring Mode</strong> allows you to visually place interactive inputs, multiple choice fields, and drag targets on any page of the PDF book!</p>
+                    
+                    <div class="author-toggle-row">
+                        <span>Enable Visual Layout Editor:</span>
+                        <label class="switch-toggle">
+                            <input type="checkbox" id="authoring-mode-checkbox" onchange="toggleAuthoringMode(this.checked)">
+                            <span class="switch-slider"></span>
+                        </label>
+                    </div>
+
+                    <div class="authoring-tools-section" id="authoring-tools-panel" style="display: none;">
+                        <h5>Visual Editor Tools</h5>
+                        <p class="section-sub">Add interactive zones directly over the book background:</p>
+                        <div class="editor-buttons-grid">
+                            <button class="btn btn-secondary-outline btn-small" onclick="spawnEditorElement('text')">
+                                <i class="fa-solid fa-plus"></i> Add Text Box
+                            </button>
+                            <button class="btn btn-secondary-outline btn-small" onclick="spawnEditorElement('choice')">
+                                <i class="fa-solid fa-plus"></i> Add Choice Circle
+                            </button>
+                            <button class="btn btn-secondary-outline btn-small" onclick="spawnEditorElement('select')">
+                                <i class="fa-solid fa-plus"></i> Add Dropdown Choice
+                            </button>
+                            <button class="btn btn-secondary-outline btn-small" onclick="spawnEditorElement('vertical-select')">
+                                <i class="fa-solid fa-plus"></i> Add Vertical Select
+                            </button>
+                            <button class="btn btn-secondary-outline btn-small" onclick="spawnEditorElement('dragtarget')">
+                                <i class="fa-solid fa-plus"></i> Add Drag-Drop Slot
+                            </button>
+                            <button class="btn btn-secondary-outline btn-small" onclick="spawnEditorElement('audio')">
+                                <i class="fa-solid fa-plus"></i> Add Audio Button
+                            </button>
+                        </div>
+                        
+                        <div class="editor-save-row">
+                            <button class="btn btn-primary btn-full" onclick="exportPageElements()">
+                                <i class="fa-solid fa-download"></i> Copy Page Configuration JSON
+                            </button>
+                            <button class="btn btn-danger-outline btn-full" onclick="resetLayoutsToDefault()" style="margin-top: 10px;">
+                                <i class="fa-solid fa-trash-arrow-up"></i> Reset Layouts to Book Defaults
+                            </button>
+                        </div>
+                        <div class="help-box border-warning">
+                            <h5>Editor Guidelines:</h5>
+                            <ul>
+                                <li><strong>Double click</strong> on the page to spawn a Text Box instantly.</li>
+                                <li><strong>Drag</strong> boxes by their handles to move them.</li>
+                                <li><strong>Drag corners</strong> to resize.</li>
+                                <li><strong>Double-click a placed box</strong> to edit its parameters (correct answer, choices list, placeholder).</li>
+                                <li><strong>Delete</strong> a box by clicking the <code>&times;</code> on its top right.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer">
+                <button class="btn btn-dark" onclick="toggleSettingsModal()">Done</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- BOX PROPERTY EDITOR DIALOG -->
+    <div class="sub-modal" id="propertyModal" style="display: none;">
+        <div class="sub-modal-content">
+            <span class="close-sub-modal" onclick="closePropertyModal()">&times;</span>
+            <h4>Edit Element Properties</h4>
+            <div class="form-group">
+                <label for="prop-ans">Correct Answer</label>
+                <input type="text" id="prop-ans" placeholder="e.g. Maria">
+            </div>
+            <div class="form-group" id="prop-opts-group">
+                <label for="prop-opts">Dropdown Choices (comma-separated, first is default)</label>
+                <input type="text" id="prop-opts" placeholder="Choose..., Max, Ben, Sam">
+            </div>
+            <div class="form-group" id="prop-ph-group">
+                <label for="prop-ph">Placeholder / Label</label>
+                <input type="text" id="prop-ph" placeholder="e.g. Name...">
+            </div>
+            <div class="form-group" id="prop-group-id-group" style="display: none;">
+                <label for="prop-group-id">Question Group ID (choices only, e.g. q1)</label>
+                <input type="text" id="prop-group-id" placeholder="e.g. q1">
+            </div>
+            <div class="sub-modal-actions">
+                <button class="btn btn-primary btn-small" onclick="saveElementProperties()">Save Properties</button>
+                <button class="btn btn-secondary btn-small" onclick="closePropertyModal()">Cancel</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase Library CDN SDK (Loads v10) -->
+    <script type="importmap">
+      {
+        "imports": {
+          "firebase/app": "https://www.gstatic.com/firebasejs/10.8.0/firebase-app.js",
+          "firebase/database": "https://www.gstatic.com/firebasejs/10.8.0/firebase-database.js"
+        }
+      }
+    </script>
+
+    <!-- Classroom Main App JavaScript -->
+    <script type="module" src="classroom.js?v=10"></script>
+</body>
+</html>

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English for Everyone Junior - Interactive Exercise 1.2</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Main Header -->
+        <header class="app-header">
+            <div class="logo-container">
+                <span class="logo-badge">Unit 1</span>
+                <h1>English for Everyone Junior</h1>
+            </div>
+            <p class="subtitle">Interactive Study Guide & Teacher Demonstrations</p>
+        </header>
+
+        <!-- Main Content Layout -->
+        <main class="app-main">
+            <!-- Left Column: Student Customization -->
+            <section class="panel glass-panel student-panel" aria-labelledby="student-panel-title">
+                <div class="panel-header">
+                    <div class="icon-circle">👤</div>
+                    <h2 id="student-panel-title">Student Profile</h2>
+                </div>
+                <p class="panel-desc">Customize your profile so you can demonstrate introducing yourself to your teacher!</p>
+                
+                <form id="profile-form" onsubmit="event.preventDefault();">
+                    <div class="form-group">
+                        <label for="student-name">Your Name</label>
+                        <input type="text" id="student-name" placeholder="Enter your name (e.g. Lewis)" required value="Lewis">
+                    </div>
+                    <div class="form-group">
+                        <label for="student-age">Your Age</label>
+                        <select id="student-age">
+                            <option value="6">6 years old</option>
+                            <option value="7">7 years old</option>
+                            <option value="8" selected>8 years old</option>
+                            <option value="9">9 years old</option>
+                            <option value="10">10 years old</option>
+                        </select>
+                    </div>
+                    <button type="button" id="update-profile-btn" class="btn btn-primary">Update Profile</button>
+                </form>
+
+                <!-- Custom Avatar Badge Display -->
+                <div class="profile-preview-card">
+                    <div class="preview-avatar" id="preview-avatar-icon">L</div>
+                    <div class="preview-info">
+                        <h3 id="preview-name">Lewis</h3>
+                        <p id="preview-details">Age: 8 years old</p>
+                        <div class="status-pill">Ready to Introduce</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Column: Interactive Exercises & Teacher Demo -->
+            <div class="exercise-column">
+                <!-- Tab Navigation -->
+                <nav class="tabs-nav" aria-label="Exercise Tabs">
+                    <button class="tab-btn active" data-tab="exercise-tab">🧩 Exercise 1.2: Match the Friends</button>
+                    <button class="tab-btn" data-tab="demo-tab">👨‍🏫 Teacher Demonstration</button>
+                </nav>
+
+                <!-- Tab 1: Exercise 1.2 Matching Game -->
+                <section id="exercise-tab" class="tab-content active" aria-labelledby="exercise-title">
+                    <div class="tab-header">
+                        <h2 id="exercise-title">Exercise 1.2: Match the Pictures to the Names</h2>
+                        <p>Read the speech bubbles, then drag and drop the names to the correct friends!</p>
+                    </div>
+
+                    <!-- Matching Game Board -->
+                    <div class="matching-board">
+                        <!-- Left Drop Zones (Character Cards) -->
+                        <div class="characters-grid" id="characters-grid">
+                            <!-- Populated dynamically by JS -->
+                        </div>
+
+                        <!-- Right Draggable Items (Names Bank) -->
+                        <div class="names-bank-container">
+                            <h3>Names Bank</h3>
+                            <div class="names-bank" id="names-bank">
+                                <!-- Populated dynamically by JS -->
+                            </div>
+                            <button id="reset-exercise-btn" class="btn btn-secondary">Reset Exercise</button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Tab 2: Teacher Demonstration -->
+                <section id="demo-tab" class="tab-content" aria-labelledby="demo-title">
+                    <div class="tab-header">
+                        <h2 id="demo-title">Teacher Demonstration Mode</h2>
+                        <p>Simulate a greeting conversation between the Teacher and you (the Student) to present to your class.</p>
+                    </div>
+
+                    <div class="demo-arena">
+                        <!-- Chat Header representing participants -->
+                        <div class="arena-actors">
+                            <div class="actor">
+                                <div class="actor-avatar teacher-avatar">T</div>
+                                <span>Teacher (Mr. Brown)</span>
+                            </div>
+                            <div class="arena-connector">🤝</div>
+                            <div class="actor">
+                                <div class="actor-avatar student-avatar" id="demo-student-avatar">L</div>
+                                <span id="demo-student-name">Lewis</span>
+                            </div>
+                        </div>
+
+                        <!-- Dialogue Log Display -->
+                        <div class="dialogue-box" id="dialogue-box">
+                            <div class="empty-state">
+                                <p>Click "Start Dialogue Demo" to begin the conversation presentation.</p>
+                            </div>
+                        </div>
+
+                        <!-- Controls -->
+                        <div class="demo-controls">
+                            <button id="start-demo-btn" class="btn btn-primary btn-large">Start Dialogue Demo</button>
+                            <button id="clear-demo-btn" class="btn btn-secondary">Clear Screen</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        
+        <footer class="app-footer">
+            <p>English for Everyone Junior: Beginner's Course. Developed for classroom demonstrations.</p>
+        </footer>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>

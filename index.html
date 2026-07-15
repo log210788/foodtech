@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book direct English lessons or Preply sessions with Teacher Lewis. High-retention, fun ESL tutoring for children and adults. Fully booked local experience.">
+    <title>Teacher Lewis | Fun & Effective ESL English Lessons</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Plus+Jakarta+Sans:wght@300..800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="kids-theme lang-en">
+    <!-- Navigation Bar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-emoji">🎒</span>
+                <span class="logo-text">
+                    <span class="lang-en">Teacher Lewis</span>
+                    <span class="lang-th">ครูลูอิส</span>
+                </span>
+            </a>
+            
+            <div class="nav-right-wrapper">
+                <nav class="nav-links">
+                    <a href="#about"><i class="fa-solid fa-user"></i> <span class="lang-en">About Me</span><span class="lang-th">เกี่ยวกับฉัน</span></a>
+                    <a href="#lessons"><i class="fa-solid fa-graduation-cap"></i> <span class="lang-en">Lessons</span><span class="lang-th">บทเรียน</span></a>
+                    <a href="#videos"><i class="fa-solid fa-video"></i> <span class="lang-en">Class Videos</span><span class="lang-th">วิดีโอการสอน</span></a>
+                    <a href="#booking" class="nav-cta"><i class="fa-solid fa-calendar-check"></i> <span class="lang-en">Book Now</span><span class="lang-th">จองเรียนเลย</span></a>
+                </nav>
+                
+                <!-- Language Switcher -->
+                <div class="lang-switcher">
+                    <button class="lang-btn active" id="lang-en-btn">EN</button>
+                    <span class="lang-divider">|</span>
+                    <button class="lang-btn" id="lang-th-btn">TH</button>
+                </div>
+            </div>
+            
+            <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="drawer-lang-switcher">
+            <button class="lang-btn-mobile active" id="lang-en-btn-mob">English</button>
+            <button class="lang-btn-mobile" id="lang-th-btn-mob">ไทย (Thai)</button>
+        </div>
+        <a href="#about" class="drawer-link"><span class="lang-en">About Me</span><span class="lang-th">เกี่ยวกับฉัน</span></a>
+        <a href="#lessons" class="drawer-link"><span class="lang-en">Lessons</span><span class="lang-th">บทเรียน</span></a>
+        <a href="#videos" class="drawer-link"><span class="lang-en">Class Videos</span><span class="lang-th">วิดีโอการสอน</span></a>
+        <a href="#booking" class="drawer-link drawer-cta"><span class="lang-en">Book Now</span><span class="lang-th">จองเรียนเลย</span></a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badges">
+                    <div class="badge-tagline">
+                        <span class="badge-icon">🇬🇧</span> 
+                        <span class="lang-en">Native British Teacher (Oxford, England)</span>
+                        <span class="lang-th">ครูเจ้าของภาษาชาวอังกฤษแท้ (จากเมืองออกซฟอร์ด)</span>
+                    </div>
+                    <div class="badge-tagline badge-discount">
+                        <span class="badge-icon">🎁</span> 
+                        <span class="lang-en">First Lesson Discount Available!</span>
+                        <span class="lang-th">มีส่วนลดพิเศษสำหรับบทเรียนแรก!</span>
+                    </div>
+                </div>
+                <h1 id="hero-title" class="hero-title">
+                    <span class="lang-en">Fun, Active & <br><span class="highlight">Effective English</span> Lessons</span>
+                    <span class="lang-th">บทเรียนภาษาอังกฤษที่<br><span class="highlight">สนุก มีชีวิตชีวา และได้ผลจริง</span></span>
+                </h1>
+                <p id="hero-subtitle" class="hero-subtitle">
+                    <span class="lang-en">Helping young learners speak English with confidence! Focused on interactive games, natural phonics, and engaging conversations.</span>
+                    <span class="lang-th">ช่วยให้เด็กๆ พูดภาษาอังกฤษได้อย่างมั่นใจ! เน้นการเล่นเกมแบบโต้ตอบ การออกเสียงแบบโฟนิกส์ธรรมชาติ และการสนทนาที่สนุกสนาน</span>
+                </p>
+                <div class="hero-ctas">
+                    <a href="#booking" class="btn btn-primary btn-large">
+                        <i class="fa-solid fa-rocket"></i> 
+                        <span class="lang-en">Book a Trial (Discount Inside)</span>
+                        <span class="lang-th">จองบทเรียนทดลองเรียน (รับส่วนลดที่นี่)</span>
+                    </a>
+                    <a href="#videos" class="btn btn-secondary btn-large">
+                        <i class="fa-solid fa-circle-play"></i> 
+                        <span class="lang-en">Watch Me Teach</span>
+                        <span class="lang-th">ดูวิดีโอการสอนของฉัน</span>
+                    </a>
+                </div>
+                <div class="hero-trust">
+                    <span class="trust-item"><i class="fa-solid fa-check"></i> <span class="lang-en">Personalized material</span><span class="lang-th">ออกแบบสื่อการเรียนการสอนเฉพาะตัว</span></span>
+                    <span class="trust-item"><i class="fa-solid fa-check"></i> <span class="lang-en">Preply verified</span><span class="lang-th">ได้รับการยืนยันตัวตนบน Preply</span></span>
+                    <span class="trust-item"><i class="fa-solid fa-check"></i> <span class="lang-en">SE Asia local experience</span><span class="lang-th">มีประสบการณ์สอนคนไทยและคนเวียดนาม</span></span>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="image-stack">
+                    <div class="image-card main-photo">
+                        <img src="profile_main.jpg" alt="Teacher Lewis classroom teaching" id="main-profile-img">
+                        <div class="photo-caption">
+                            <i class="fa-solid fa-heart"></i> 
+                            <span class="lang-en">Teacher Lewis in action!</span>
+                            <span class="lang-th">ครูลูอิสขณะทำการสอนเด็กๆ!</span>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-top">
+                        <span class="f-emoji">🌟</span>
+                        <div class="f-text">
+                            <strong>100%</strong>
+                            <span>
+                                <span class="lang-en">Retention Rate</span>
+                                <span class="lang-th">นักเรียนเรียนต่อ</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="floating-badge badge-bottom">
+                        <span class="f-emoji">🎉</span>
+                        <div class="f-text">
+                            <strong>1,000+</strong>
+                            <span>
+                                <span class="lang-en">Hours Taught</span>
+                                <span class="lang-th">ชั่วโมงที่สอนแล้ว</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demographic Tab Switcher -->
+    <section class="toggle-section" id="mode-selector">
+        <div class="container">
+            <div class="toggle-intro">
+                <h2>
+                    <span class="lang-en">Choose Your Lesson Style</span>
+                    <span class="lang-th">เลือกรูปแบบบทเรียนของคุณ</span>
+                </h2>
+                <p>
+                    <span class="lang-en">I tailor my teaching style to match the age and objectives of my students.</span>
+                    <span class="lang-th">ฉันปรับเปลี่ยนรูปแบบการสอนให้เหมาะสมตามอายุและเป้าหมายการเรียนของนักเรียน</span>
+                </p>
+            </div>
+            
+            <div class="theme-switch-container">
+                <button class="switch-btn active" id="btn-kids">
+                    <i class="fa-solid fa-child"></i> 
+                    <span class="lang-en">Kids English <span>(Ages 4-15)</span></span>
+                    <span class="lang-th">ภาษาอังกฤษสำหรับเด็ก <span>(อายุ 4-15 ปี)</span></span>
+                </button>
+                <button class="switch-btn" id="btn-adults">
+                    <i class="fa-solid fa-user-tie"></i> 
+                    <span class="lang-en">Adult English <span>(Ages 16+)</span></span>
+                    <span class="lang-th">ภาษาอังกฤษสำหรับผู้ใหญ่ <span>(อายุ 16 ปีขึ้นไป)</span></span>
+                </button>
+                <div class="switch-indicator" id="switch-indicator"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lessons & Showcase Section -->
+    <section class="lessons-section" id="lessons">
+        <div class="container">
+            
+            <!-- Kids Mode Section (Visible by Default) -->
+            <div class="lesson-view active" id="view-kids">
+                <div class="section-header">
+                    <span class="section-tag kids-tag">
+                        <span class="lang-en">LEARN & PLAY</span>
+                        <span class="lang-th">เรียนรู้และสนุกสนาน</span>
+                    </span>
+                    <h2>
+                        <span class="lang-en">English Adventures for Kids</span>
+                        <span class="lang-th">การผจญภัยภาษาอังกฤษสำหรับเด็ก</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-en">My classes focus on high-energy, immersive activities that keep children excited and speaking the entire lesson.</span>
+                        <span class="lang-th">ชั้นเรียนของฉันเน้นกิจกรรมที่ให้พลังงานสูงและสมจริง เพื่อให้เด็กๆ ตื่นเต้นและมีโอกาสฝึกฝนการพูดตลอดเวลา</span>
+                    </p>
+                </div>
+                
+                <div class="lessons-grid">
+                    <!-- Phonics & Reading -->
+                    <div class="lesson-card kids-card">
+                        <div class="card-icon"><i class="fa-solid fa-spell-check"></i></div>
+                        <h3>
+                            <span class="lang-en">Phonics & Pronunciation</span>
+                            <span class="lang-th">ออกเสียงแบบโฟนิกส์และการออกเสียงที่ถูกต้อง</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Perfect for beginners. We build letter sounds, blending skills, and correct mouth muscle positions using physical prompts and visuals.</span>
+                            <span class="lang-th">เหมาะสำหรับผู้เริ่มต้น เราสร้างเสียงพยัญชนะ เสียงสระ ผสมเสียงคำ และฝึกรูปปากที่ถูกต้องผ่านสื่อและกิจกรรมโต้ตอบ</span>
+                        </p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Interactive alphabet games</span><span class="lang-th">เกมตัวอักษรแบบโต้ตอบ</span></li>
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Fun blending exercises</span><span class="lang-th">แบบฝึกหัดผสมเสียงแสนสนุก</span></li>
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Sound-spelling patterns</span><span class="lang-th">รูปแบบเสียงสะกดคำสะดุดตา</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Conversation & Vocabulary -->
+                    <div class="lesson-card kids-card">
+                        <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>
+                            <span class="lang-en">Interactive Speaking</span>
+                            <span class="lang-th">การฝึกพูดคุยแบบมีส่วนร่วม</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Getting kids to talk! Through show-and-tell, roleplay, and topical discussions, children express themselves naturally.</span>
+                            <span class="lang-th">กระตุ้นให้น้องๆ กล้าเปิดปากพูด! ผ่านกิจกรรมการอวดของเล่าเรื่อง บทบาทสมมติ และการพูดคุยหัวข้อที่คุ้นเคยในชีวิตประจำวัน</span>
+                        </p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Visual matching activities</span><span class="lang-th">กิจกรรมจับคู่ภาพเสริมการจำ</span></li>
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Fun daily dialogues</span><span class="lang-th">บทสนทนาประจำวันน่ารักๆ</span></li>
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Action-verb games (TPR)</span><span class="lang-th">เกมคำกริยาเน้นขยับร่างกาย (TPR)</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- School Support & Exam Prep -->
+                    <div class="lesson-card kids-card">
+                        <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <h3>
+                            <span class="lang-en">Homework & School Prep</span>
+                            <span class="lang-th">ช่วยการบ้านและติวเตรียมตัวเรียน</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Support for international or bilingual school curriculums. We practice school textbook lessons and prepare for tests.</span>
+                            <span class="lang-th">สนับสนุนหลักสูตรโรงเรียนสองภาษา (Bilingual) และนานาชาติ ฝึกฝนความรู้ตามตารางแบบเรียนของโรงเรียนและเน้นทบทวนก่อนสอบ</span>
+                        </p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Sentence structure building</span><span class="lang-th">ฝึกฝนโครงสร้างประโยค</span></li>
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Reading comprehension skills</span><span class="lang-th">ทักษะการอ่านทำความเข้าใจ</span></li>
+                            <li><i class="fa-solid fa-star"></i> <span class="lang-en">Grammar fundamentals</span><span class="lang-th">ปูพื้นฐานไวยากรณ์ให้แม่นยำ</span></li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Lesson Preview Callout -->
+                <div class="kids-callout">
+                    <div class="callout-content">
+                        <h3>
+                            <span class="lang-en">🎨 Personalized Material & Games</span>
+                            <span class="lang-th">🎨 สื่อและเกมเฉพาะบุคคลที่น้องๆ ชื่นชอบ</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">No boring textbooks! I create custom visual slides, dynamic digital quizzes, and memory games specifically designed for your child's interests (such as cartoons, animals, or sports).</span>
+                            <span class="lang-th">ไม่มีหนังสือเรียนน่าเบื่อ! ฉันใช้สื่อสไลด์ที่น่าสนใจ ควิซดิจิทัลแบบเรียลไทม์ และเกมส์ความจำที่สอดแทรกความสนใจของลูกคุณ (เช่น ตัวการ์ตูน สัตว์เลี้ยง หรือกีฬาที่ชื่นชอบ)</span>
+                        </p>
+                    </div>
+                    <div class="callout-visual">
+                        <i class="fa-solid fa-puzzle-piece floating-icon"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Adults Mode Section (Hidden by Default) -->
+            <div class="lesson-view" id="view-adults">
+                <div class="section-header">
+                    <span class="section-tag adults-tag">
+                        <span class="lang-en">RESULTS-ORIENTED</span>
+                        <span class="lang-th">เน้นผลลัพธ์ที่ใช้งานได้จริง</span>
+                    </span>
+                    <h2>
+                        <span class="lang-en">Goal-Driven English for Adults</span>
+                        <span class="lang-th">ภาษาอังกฤษเพื่อความสำเร็จของผู้ใหญ่</span>
+                    </h2>
+                    <p class="section-subtitle">
+                        <span class="lang-en">Practical lessons designed to boost your professional success, travel freedom, and fluency confidence.</span>
+                        <span class="lang-th">บทเรียนเชิงปฏิบัติเพื่อเพิ่มพูนความก้าวหน้าในอาชีพการงาน ความคล่องตัวในการเดินทางท่องเที่ยว และเพิ่มความมั่นใจในการพูด</span>
+                    </p>
+                </div>
+                
+                <div class="lessons-grid">
+                    <!-- Conversational Fluency -->
+                    <div class="lesson-card adults-card">
+                        <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+                        <h3>
+                            <span class="lang-en">Conversational Fluency</span>
+                            <span class="lang-th">การสนทนาภาษาอังกฤษให้คล่องแคล่ว</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Ditch the textbooks and discuss real-world topics. Learn idioms, native slang, expressions, and cultural nuances.</span>
+                            <span class="lang-th">ก้าวข้ามบทเรียนแบบเดิมๆ ด้วยการถกประเด็นหัวข้อยอดนิยมในชีวิตจริง เรียนรู้การใช้วลี สแลง และความละเอียดอ่อนทางวัฒนธรรม</span>
+                        </p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Accent reduction & voice training</span><span class="lang-th">ปรับสำเนียงและฝึกโทนการออกเสียง</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Topical discussions & debate</span><span class="lang-th">การโต้วาทีและสนทนาเชิงหัวข้อ</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Error correction & note taking</span><span class="lang-th">วิเคราะห์แก้จุดผิดพลาดและจดบันทึกคำแนะนำ</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Business English -->
+                    <div class="lesson-card adults-card">
+                        <div class="card-icon"><i class="fa-solid fa-briefcase"></i></div>
+                        <h3>
+                            <span class="lang-en">Business Communication</span>
+                            <span class="lang-th">การสื่อสารในโลกธุรกิจและการทำงาน</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Succeed in global workplaces. Prepare for job interviews, formal email writing, presentations, and client negotiations.</span>
+                            <span class="lang-th">เพิ่มความโดดเด่นในสถานที่ทำงานระดับสากล เตรียมพร้อมสำหรับการสัมภาษณ์งาน เขียนอีเมลที่เป็นทางการ ทำพรีเซนเทชั่น และการเจรจาต่อรองลูกค้า</span>
+                        </p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Resume & Cover Letter review</span><span class="lang-th">ตรวจแก้นามบัตร/เรซูเม่และจดหมายสมัครงาน</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Interview simulation & feedback</span><span class="lang-th">จำลองการสัมภาษณ์พร้อมข้อเสนอแนะเชิงลึก</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Presentation practice</span><span class="lang-th">ฝึกพรีเซนต์ภาษาอังกฤษอย่างราบรื่น</span></li>
+                        </ul>
+                    </div>
+
+                    <!-- Travel & Expat Prep -->
+                    <div class="lesson-card adults-card">
+                        <div class="card-icon"><i class="fa-solid fa-plane"></i></div>
+                        <h3>
+                            <span class="lang-en">Travel & Everyday English</span>
+                            <span class="lang-th">ภาษาอังกฤษเพื่อการเดินทางและชีวิตประจำวัน</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Prepare for life abroad. Learn how to order food, book accommodation, ask for directions, and converse with locals confidently.</span>
+                            <span class="lang-th">เตรียมความพร้อมก่อนใช้ชีวิตต่างแดน เรียนรู้วิธีสั่งอาหาร จองที่พัก สอบถามเส้นทาง และสนทนากับชาวต่างชาติอย่างเป็นธรรมชาติ</span>
+                        </p>
+                        <ul class="card-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Emergency situation vocab</span><span class="lang-th">คำศัพท์เมื่อเกิดกรณีฉุกเฉิน</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Restaurant & hotel roleplay</span><span class="lang-th">ฝึกทักษะการสั่งเมนูเช็คอินตามบทบาทสมมติ</span></li>
+                            <li><i class="fa-solid fa-circle-check"></i> <span class="lang-en">Local SE Asia travel advice</span><span class="lang-th">การแลกเปลี่ยนคำแนะนำท่องเที่ยวอาเซียน</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Adult Callout -->
+                <div class="adults-callout">
+                    <div class="callout-content">
+                        <h3>
+                            <span class="lang-en">📊 Professional Accent & Fluency Coach</span>
+                            <span class="lang-th">📊 โค้ชผู้สอนการสนทนาและปรับสำเนียงอย่างใกล้ชิด</span>
+                        </h3>
+                        <p>
+                            <span class="lang-en">Living and working in Vietnam and Thailand gives me direct insight into the common pronunciation challenges Asian learners face. We will focus heavily on intonation, mouth shapes, and linking words to make you sound natural.</span>
+                            <span class="lang-th">การที่ฉันอาศัยและทำงานทั้งในประเทศเวียดนามและประเทศไทย ทำให้รู้ลึกและเห็นถึงจุดที่นักเรียนแถบเอเชียมักมีอุปสรรคในการออกเสียง เราจะเน้นเรื่องน้ำหนักเสียง รูปปาก และการเชื่อมโยงคำ เพื่อให้คุณพูดคุยได้ดูเป็นธรรมชาติเหมือนเจ้าของภาษา</span>
+                        </p>
+                    </div>
+                    <div class="callout-visual">
+                        <i class="fa-solid fa-circle-nodes floating-icon"></i>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Videos Gallery Section -->
+    <section class="videos-section" id="videos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <span class="lang-en">TEACHING IN ACTION</span>
+                    <span class="lang-th">ห้องเรียนเสมือนจริง</span>
+                </span>
+                <h2>
+                    <span class="lang-en">Watch My One-on-One Classes</span>
+                    <span class="lang-th">ชมวิดีโอตัวอย่างการสอนแบบตัวต่อตัว</span>
+                </h2>
+                <p>
+                    <span class="lang-en">See exactly how I engage students and keep my lessons fun, active, and fully booked!</span>
+                    <span class="lang-th">มาดูวิธีที่ฉันดึงความสนใจนักเรียนและทำให้การเรียนวิชานี้กลายเป็นเรื่องที่สนุกสนาน มีชีวิตชีวา และจองคิวแน่นตลอดเวลา!</span>
+                </p>
+            </div>
+            
+            <div class="video-grid">
+                <!-- Video Item 1 -->
+                <div class="video-card" onclick="openVideoModal('IMG_1285.mov')">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder placeholder-blue">
+                            <i class="fa-solid fa-child-reaching class-type-icon"></i>
+                            <span class="video-title">
+                                <span class="lang-en">Interactive Phonics Game</span>
+                                <span class="lang-th">เกมโฟนิกส์เสริมความจำ</span>
+                            </span>
+                            <span class="video-desc">Classroom Demo (1-on-1)</span>
+                        </div>
+                        <div class="play-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>
+                            <span class="lang-en">Phonics & Reading Action</span>
+                            <span class="lang-th">กิจกรรมฝึกอ่านออกเสียงโฟนิกส์</span>
+                        </h4>
+                        <span class="duration-tag"><i class="fa-regular fa-clock"></i> <span class="lang-en">Video Demo 1</span><span class="lang-th">วิดีโอสาธิต 1</span></span>
+                    </div>
+                </div>
+
+                <!-- Video Item 2 -->
+                <div class="video-card" onclick="openVideoModal('IMG_1286.mov')">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder placeholder-pink">
+                            <i class="fa-solid fa-palette class-type-icon"></i>
+                            <span class="video-title">
+                                <span class="lang-en">Alphabet Blending Adventure</span>
+                                <span class="lang-th">การผจญภัยผสมตัวอักษร</span>
+                            </span>
+                            <span class="video-desc">Classroom Demo (1-on-1)</span>
+                        </div>
+                        <div class="play-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>
+                            <span class="lang-en">Active Speaking Games</span>
+                            <span class="lang-th">เกมพัฒนาการพูดสื่อสาร</span>
+                        </h4>
+                        <span class="duration-tag"><i class="fa-regular fa-clock"></i> <span class="lang-en">Video Demo 2</span><span class="lang-th">วิดีโอสาธิต 2</span></span>
+                    </div>
+                </div>
+
+                <!-- Video Item 3 -->
+                <div class="video-card" onclick="openVideoModal('IMG_1289.mov')">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder placeholder-green">
+                            <i class="fa-solid fa-shapes class-type-icon"></i>
+                            <span class="video-title">
+                                <span class="lang-en">Visual Vocabulary Matching</span>
+                                <span class="lang-th">เกมจับคู่คำศัพท์เชิงภาพ</span>
+                            </span>
+                            <span class="video-desc">Classroom Demo (1-on-1)</span>
+                        </div>
+                        <div class="play-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>
+                            <span class="lang-en">Vocabulary & Memory</span>
+                            <span class="lang-th">การสร้างคำศัพท์และความจำ</span>
+                        </h4>
+                        <span class="duration-tag"><i class="fa-regular fa-clock"></i> <span class="lang-en">Video Demo 3</span><span class="lang-th">วิดีโอสาธิต 3</span></span>
+                    </div>
+                </div>
+
+                <!-- Video Item 4 -->
+                <div class="video-card" onclick="openVideoModal('IMG_1290.mov')">
+                    <div class="video-thumbnail">
+                        <div class="thumbnail-placeholder placeholder-orange">
+                            <i class="fa-solid fa-face-smile class-type-icon"></i>
+                            <span class="video-title">
+                                <span class="lang-en">Daily Dialogues & Speaking</span>
+                                <span class="lang-th">การโต้ตอบชีวิตประจำวัน</span>
+                            </span>
+                            <span class="video-desc">Classroom Demo (1-on-1)</span>
+                        </div>
+                        <div class="play-overlay">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                    <div class="video-info">
+                        <h4>
+                            <span class="lang-en">Fluency & Sentence Building</span>
+                            <span class="lang-th">การสร้างประโยคคุยคล่องตัว</span>
+                        </h4>
+                        <span class="duration-tag"><i class="fa-regular fa-clock"></i> <span class="lang-en">Video Demo 4</span><span class="lang-th">วิดีโอสาธิต 4</span></span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="video-disclaimer">
+                <i class="fa-solid fa-circle-info"></i>
+                <div class="disclaimer-text">
+                    <span class="lang-en"><strong>Note for Lewis:</strong> The raw video files in your project directory (IMG_1285.mov, etc.) are too large (~500MB each) to load smoothly on GitHub Pages. To activate these buttons, upload the files to Google Drive or YouTube (as Unlisted) and paste the links into the HTML code! We have set up a placeholder viewer for now.</span>
+                    <span class="lang-th"><strong>คำแนะนำสำหรับครูลูอิส:</strong> ไฟล์วิดีโอดิบของคุณ (IMG_1285.mov และอื่นๆ) มีขนาดใหญ่เกินไป (~500MB) ที่จะโหลดได้เร็วบนหน้าเว็บ เพื่อให้กดเล่นได้ ขอแนะนำให้อัปโหลดวิดีโอไปยัง YouTube (Unlisted) หรือ Google Drive แล้วนำลิงก์แชร์มาอัปเดตลงในโค้ด index.html นี้ครับ</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-section" id="about">
+        <div class="container about-container">
+            <div class="about-visual">
+                <div class="about-image-card">
+                    <img src="profile_heic.jpg" alt="Teacher Lewis teaching in Thailand and Vietnam">
+                    <div class="badge-country vn">🇻🇳 Vietnam</div>
+                    <div class="badge-country th">🇹🇭 Thailand</div>
+                </div>
+            </div>
+            
+            <div class="about-content">
+                <span class="section-tag">
+                    <span class="lang-en">MEET YOUR TEACHER</span>
+                    <span class="lang-th">ทำความรู้จักกับคุณครู</span>
+                </span>
+                <h2>
+                    <span class="lang-en">Native British Teacher — Experienced & Fully Booked</span>
+                    <span class="lang-th">ครูเจ้าของภาษาชาวอังกฤษ — ประสบการณ์สูงและคิวแน่น</span>
+                </h2>
+                <p>
+                    <span class="lang-en">Hello! I am <strong>Teacher Lewis</strong>. I am a native English teacher from Oxford, England, currently living and working in both Vietnam and Thailand. I teach both in physical schools and online to students around the globe.</span>
+                    <span class="lang-th">สวัสดีครับ! ผมชื่อ <strong>ครูลูอิส (Teacher Lewis)</strong> เป็นครูเจ้าของภาษาชาวอังกฤษแท้ๆ จากเมืองออกซฟอร์ด (Oxford, England) ปัจจุบันทำงานและอาศัยสลับระหว่างประเทศเวียดนามและประเทศไทย ผมสอนทั้งที่โรงเรียนและแบบออนไลน์แก่นักเรียนทั่วโลก</span>
+                </p>
+                <p>
+                    <span class="lang-en">At my physical volunteer school, I am proud to say that my classes are <strong>fully booked</strong>—a success rate that sets me apart and comes from my active, physical, and highly communicative teaching method. I love what I do, and my students love coming to class!</span>
+                    <span class="lang-th">สำหรับการสอนในโรงเรียนท้องถิ่นที่ผมเป็นอาสาสมัคร ชั้นเรียนของผมได้รับการจองคิวจน<strong>เต็มทุกสล็อต</strong> ซึ่งเป็นความสำเร็จที่ทำให้ผมภูมิใจและเป็นผลลัพธ์ที่มาจากการเลือกใช้วิธีสอนแบบโต้ตอบ การขยับเน้นภาพทางกายภาพ และเน้นการสื่อสารอย่างสูงสุด ผมรักในการสอน และนักเรียนต่างก็มีความสุขที่ได้เข้ามาเรียน!</span>
+                </p>
+                <p>
+                    <span class="lang-en">Whether your child is learning their first words of English or you are an adult looking to sharpen your professional conversational fluency, I create a supportive, positive environment where you can build confidence quickly.</span>
+                    <span class="lang-th">ไม่ว่าลูกของคุณเพิ่งจะเริ่มจำศัพท์ภาษาอังกฤษคำแรก หรือคุณเป็นผู้ใหญ่ที่สนใจขัดเกลาสำเนียงการสนทนาให้ลื่นไหลมีอาชีพ ผมพร้อมที่จะสร้างบรรยากาศการเรียนรู้ที่เกื้อหนุน เป็นบวก และช่วยเพิ่มความมั่นใจได้อย่างรวดเร็วครับ</span>
+                </p>
+                
+                <div class="credentials">
+                    <div class="cred-item">
+                        <i class="fa-solid fa-certificate"></i>
+                        <div>
+                            <strong>TEFL / TESOL Certified</strong>
+                            <span><span class="lang-en">International teaching standards</span><span class="lang-th">ใบรับรองหลักสูตรการสอนมาตรฐานสากล</span></span>
+                        </div>
+                    </div>
+                    <div class="cred-item">
+                        <i class="fa-solid fa-crown"></i>
+                        <div>
+                            <strong><span class="lang-en">Oxford Accent</span><span class="lang-th">สำเนียงออกซฟอร์ดบริติช</span></strong>
+                            <span>
+                                <span class="lang-en">Standard British English (RP)</span>
+                                <span class="lang-th">ภาษาอังกฤษสำเนียงบริติชมาตรฐาน</span>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="cred-item">
+                        <i class="fa-solid fa-earth-americas"></i>
+                        <div>
+                            <strong>Global Classroom</strong>
+                            <span>
+                                <span class="lang-en">Teaching students from Russia, Japan, Korea, Vietnam, Thailand and beyond</span>
+                                <span class="lang-th">สอนนักเรียนหลากหลายชาติ เช่น รัสเซีย ญี่ปุ่น เกาหลี เวียดนาม ไทย และประเทศอื่นๆ</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking & Contact Section -->
+    <section class="booking-section" id="booking">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <span class="lang-en">SECURE YOUR SPOT</span>
+                    <span class="lang-th">ลงชื่อจองเรียนของท่าน</span>
+                </span>
+                <h2>
+                    <span class="lang-en">Book a Class with Me</span>
+                    <span class="lang-th">จองบทเรียนกับผมได้ง่ายๆ</span>
+                </h2>
+                <p>
+                    <span class="lang-en">Book directly on Preply, use my referral code for student discounts, or send me a direct email inquiry!</span>
+                    <span class="lang-th">จองบทเรียนผ่านระบบ Preply, รับส่วนลดพิเศษจากลิงก์สมาชิกใหม่ หรือส่งอีเมลติดต่อสอบถามโดยตรงกับผมได้เลย!</span>
+                </p>
+            </div>
+            
+            <div class="booking-grid">
+                <!-- Preply Direct Card -->
+                <div class="booking-card highlight-card">
+                    <div class="card-badge">
+                        <span class="lang-en">RECOMMENDED</span>
+                        <span class="lang-th">แนะนำที่สุด</span>
+                    </div>
+                    <div class="booking-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>
+                        <span class="lang-en">Book on Preply</span>
+                        <span class="lang-th">จองเรียนผ่าน Preply</span>
+                    </h3>
+                    <p>
+                        <span class="lang-en">Schedule a 1-on-1 lesson instantly via the Preply platform. View my schedule, watch my introductory video, and select your slot.</span>
+                        <span class="lang-th">เลือกเวลาและจองคลาสเรียน 1-on-1 ได้ทันทีผ่านแพลตฟอร์มของ Preply ดูตารางว่าง วิดีโอแนะนำตัว และจองสล็อตที่ท่านสะดวกได้รวดเร็ว</span>
+                    </p>
+                    
+                    <a href="https://preply.in/LEWIS6EN3559645810?ts=17830638" target="_blank" class="btn btn-primary btn-full">
+                        <i class="fa-solid fa-circle-check"></i> 
+                        <span class="lang-en">Go to Preply Profile</span>
+                        <span class="lang-th">เข้าสู่หน้าโปรไฟล์ Preply</span>
+                    </a>
+                    
+                    <div class="qr-container">
+                        <p class="qr-label">
+                            <span class="lang-en">Scan to open my Preply Profile:</span>
+                            <span class="lang-th">สแกนเพื่อเปิดโปรไฟล์ของฉันบนมือถือ:</span>
+                        </p>
+                        <img src="preply.png" alt="Preply Profile QR Code" class="qr-code-img">
+                    </div>
+                </div>
+
+                <!-- Preply Referral Discount Card -->
+                <div class="booking-card">
+                    <div class="booking-icon"><i class="fa-solid fa-gift"></i></div>
+                    <h3>
+                        <span class="lang-en">New to Preply? Get a Discount</span>
+                        <span class="lang-th">นักเรียนใหม่? รับส่วนลดพิเศษ</span>
+                    </h3>
+                    <p>
+                        <span class="lang-en">Use my official tutor referral link to register on Preply and get a substantial discount on your very first trial lesson package!</span>
+                        <span class="lang-th">ลงทะเบียนบัญชีใหม่ผ่านลิงก์แนะนำครูที่เป็นทางการของผมเพื่อรับสิทธิ์ส่วนลดค่าเรียนของคาบทดลองเรียนแพ็คเกจแรกทันที!</span>
+                    </p>
+                    
+                    <a href="https://preply.com/en/?pref=Mjc4ODM4Mjk=&id=1783063843.322136&ep=w1" target="_blank" class="btn btn-secondary btn-full">
+                        <i class="fa-solid fa-percent"></i> 
+                        <span class="lang-en">Claim Discount Offer</span>
+                        <span class="lang-th">รับสิทธิ์รับส่วนลดที่นี่</span>
+                    </a>
+                    
+                    <ul class="discount-benefits">
+                        <li><i class="fa-solid fa-check"></i> <span class="lang-en">Discount applied automatically</span><span class="lang-th">ระบบหักส่วนลดโดยอัตโนมัติ</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span class="lang-en">Full platform access to schedule</span><span class="lang-th">เลือกเวลากำหนดการได้ตามปกติ</span></li>
+                        <li><i class="fa-solid fa-check"></i> <span class="lang-en">Safe and secure payments</span><span class="lang-th">ระบบการชำระเงินที่ปลอดภัยและมั่นใจได้</span></li>
+                    </ul>
+                </div>
+
+                <!-- Direct Contact / Email Card -->
+                <div class="booking-card">
+                    <div class="booking-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <h3>
+                        <span class="lang-en">Direct Inquiries</span>
+                        <span class="lang-th">สอบถามข้อมูลโดยตรง</span>
+                    </h3>
+                    <p>
+                        <span class="lang-en">Have questions about group classes, private tutoring packages, or customized curriculums? Reach out to me directly via email.</span>
+                        <span class="lang-th">ต้องการติดต่อสอบถามข้อสงสัยในบทเรียน นัดหมายรูปแบบคลาสแบบส่วนตัว หรือปรับหลักสูตรเฉพาะบุคคล? ส่งข้อความหาผมได้โดยตรง</span>
+                    </p>
+                    
+                    <a href="mailto:teachelewis88@gmail.com?subject=Inquiry%20about%20English%20Lessons" class="btn btn-dark btn-full">
+                        <i class="fa-solid fa-paper-plane"></i> 
+                        <span class="lang-en">Send Email Inquiry</span>
+                        <span class="lang-th">ส่งอีเมลติดต่อสอบถาม</span>
+                    </a>
+                    
+                    <div class="contact-details-box">
+                        <p><strong><span class="lang-en">Response Time:</span><span class="lang-th">ระยะเวลาตอบกลับ:</span></strong> <span class="lang-en">Within 12-24 hours</span><span class="lang-th">ภายใน 12-24 ชั่วโมง</span></p>
+                        <p><strong><span class="lang-en">Email Address:</span><span class="lang-th">อีเมลหลัก:</span></strong> <br><span class="highlight-email">teachelewis88@gmail.com</span></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <p>&copy; 2026 Teacher Lewis. All Rights Reserved. ESL English Tutor.</p>
+            <div class="footer-links">
+                <a href="#about"><span class="lang-en">About</span><span class="lang-th">เกี่ยวกับฉัน</span></a>
+                <a href="#lessons"><span class="lang-en">Lessons</span><span class="lang-th">บทเรียน</span></a>
+                <a href="#videos"><span class="lang-en">Videos</span><span class="lang-th">วิดีโอ</span></a>
+                <a href="#booking"><span class="lang-en">Book Lesson</span><span class="lang-th">จองเรียน</span></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal Viewer -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeVideoModal()">&times;</span>
+            <div class="modal-body">
+                <h3>
+                    <span class="lang-en">Classroom Video Showcase</span>
+                    <span class="lang-th">รายละเอียดห้องเรียนจำลอง</span>
+                </h3>
+                <div class="modal-video-placeholder">
+                    <i class="fa-solid fa-circle-play modal-play-icon"></i>
+                    <p class="modal-placeholder-text">
+                        <span class="lang-en">This button is configured to play <strong><span id="modal-video-filename"></span></strong>.</span>
+                        <span class="lang-th">ปุ่มนี้ถูกกำหนดไว้เพื่อเปิดไฟล์ <strong><span id="modal-video-filename-th"></span></strong>.</span>
+                    </p>
+                    <p class="modal-placeholder-sub">
+                        <span class="lang-en">To play your raw videos directly on this site, upload them to YouTube (Unlisted) or Google Drive, then link them in your HTML code, or place compressed WebM/MP4 versions of the video files directly in your folder!</span>
+                        <span class="lang-th">การเล่นไฟล์ดิบขนาดใหญ่บนหน้าเว็บบนโฮสต์จะช้าลงอย่างมาก เพื่อการใช้งานที่เต็มรูปแบบ แนะนำให้อัปโหลดวิดีโอไปยัง YouTube หรือ Google Drive แล้วนำลิงก์แชร์มาสวมทับ หรือบันทึกเป็นฟอร์แมตบีบอัด MP4 ไว้ในโฟลเดอร์เดียวกันครับ</span>
+                    </p>
+                </div>
+                <div class="modal-ctas">
+                    <a href="mailto:teachelewis88@gmail.com" class="btn btn-primary">
+                        <i class="fa-solid fa-envelope"></i> 
+                        <span class="lang-en">Book This Lesson Style</span>
+                        <span class="lang-th">จองเรียนบทเรียนสไตล์นี้</span>
+                    </a>
+                    <button class="btn btn-secondary" onclick="closeVideoModal()">
+                        <span class="lang-en">Close Window</span>
+                        <span class="lang-th">ปิดหน้าต่างนี้</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Script -->
+    <script src="app.js"></script>
+</body>
+</html>

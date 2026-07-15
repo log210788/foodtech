@@ -1,0 +1,8 @@
+*.mov
+*.MOV
+*.heic
+*.HEIC
+*.pdf
+*.PDF
+__pycache__/
+*.pyc
